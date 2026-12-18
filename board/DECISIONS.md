@@ -19,3 +19,5 @@ One row per decision. The lead appends here whenever the author approves, reject
 | 2026-12-17 | T-010 #13 | **Dates accepted** — father b. 1966, mother b. 1970 d. 2020, shop closed c. 1991. | Provisional per era-1-overview. |
 | 2026-12-17 | T-010 #2, #9 | **Parked:** whether real religion exists, and the father's faith. | Behind the origin-of-powers rework. No further PRs until discussed. |
 | 2026-12-17 | T-010 #5, #10 | **Awaiting final pick:** mother's and physics teacher's names. | Foreshadowing options offered; mother's name partly depends on #2. |
+| 2026-12-18 | T-010 #5 | **Mother is named Emely** (Emy; "Ma"). | Latin *aemulus*, "striving". No religious root, so safe under either origin outcome. |
+| 2026-12-18 | T-010 #10 | **Physics teacher is Mr. Porter.** | A porter is a doorkeeper; he is the researcher who props the door open in arc-00. |

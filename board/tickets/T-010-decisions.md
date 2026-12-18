@@ -9,7 +9,7 @@ status: awaiting author
 
 **How to use this file.** One decision per block. Comment on any line in the PR's *Files changed* tab to push back, ask, or choose something other than the recommendation. Fill in **Author's call** inline if you prefer — either works, I read both.
 
-**Status after review, 2026-12-17: 9 settled, 2 parked, 2 awaiting a final pick.** Replies are on the PR threads. Nothing is applied to `story-bible/` yet — decisions 2 and 9 are parked behind the origin-of-powers question, and 1 and 5 interact with it.
+**Status: 11 settled, 2 parked (2026-12-18).** Replies are on the PR threads. Nothing is applied to `story-bible/` yet — decisions 2 and 9 are parked behind the origin-of-powers question, and 1 and 5 interact with it.
 
 Reasoning, evidence and the filled worksheets are in `T-010-proposal.md`. You should not need it to decide — it is there if a recommendation looks wrong and you want to see why it was made.
 
@@ -47,23 +47,13 @@ Reasoning, evidence and the filled worksheets are in `T-010-proposal.md`. You sh
 
 Home health aide, two semesters short of the LPN licence. Gives her something of her own in every scene, makes her Arc 1 "one step at a time" occupational rather than maternal, and answers a question the bible never does: why a physics kid ends up in a surgical residency.
 
-## 5 🔶 AWAITING FINAL PICK — foreshadowing options offered
+## 5 ✅ SETTLED — Emely
 
-**Author's call:** wants the name to foreshadow her character or a key plot moment; otherwise likes **Emily** (*"could be white or Spanish"*).
+**Author's call:** **Emely.** Shortened to "Emy", and "Ma" in Eli's narration.
 
-Planted against her two canon facts: **she is safety** (`iris.md`: *"His mother was safety"*), and **she dies in 2020**, removing it.
+His Emily, in a form genuinely common in Cuban and Dominican families. Carries its own plant: Emilia is from Latin *aemulus*, **striving, rivalling** — the woman two semesters short who keeps going back.
 
-| Name | Short form | What it plants |
-|---|---|---|
-| **Amparo** | Paro, Amparito | **Shelter, refuge, protection.** The woman the story calls safety is named Shelter; nobody remarks on it for five arcs; then it's gone. |
-| **Consuelo** | Chelo | **Consolation, comfort.** Same mechanism, softer, warm in the kitchen scenes. |
-| **Emely / Emelina** | Emy, "Ma" | The author's Emily in a form genuinely common in Cuban and Dominican families. Emilia is from Latin *aemulus* — **striving, rivalling**. The woman two semesters short who keeps going back. |
-
-**Dependency:** *Amparo* and *Consuelo* are both Marian in origin, as is *Altagracia*. If the origin-of-powers decision removes real religion from this world, those names lose what produced them. **Emely has no religious root** and survives either outcome.
-
-**Recommendation:** hold until decision 2 lands. If deciding now: **Amparo** is the strongest plant, **Emely** the safest.
-
-**Author's call:**
+Also the only one of the three with **no religious root**, so it survives either outcome of the origin-of-powers question. Amparo and Consuelo (and Altagracia) are Marian and would have needed revisiting.
 
 ## 6 ✅ SETTLED — PATH track-and-signal
 
@@ -87,23 +77,13 @@ Both rejections hold. *Willie* is a real problem in a story asking whether he wi
 
 Downstream of decision 2 rather than parallel to it: lapsed Catholic, observant, or oriented toward the Book of Nexa is not answerable until we know whether real religion exists here.
 
-## 10 🔶 AWAITING FINAL PICK — foreshadowing options offered
+## 10 ✅ SETTLED — Mr. Porter
 
-**Author's call:** Ostrowski acceptable, but asked where it came from, whether it carries hidden meaning, and whether there is a foreshadowing opportunity.
+**Author's call:** **Mr. Porter.**
 
-**Honest answer: Ostrowski carries nothing.** It was picked for Hudson County texture and a warm nickname. And canon was already waiting for this — `characters/physics-teacher.md` ends: *"**Name:** TBD — will arrive when he starts speaking on the page."*
+A porter *is* a doorkeeper (Latin *porta*, gate). `arc-00.md`'s butterfly chain has *"a researcher (revealed in Arc 6 to be Eli's future physics teacher) **props a door open** briefly"* — so the man who opened the door has been called the doorkeeper since his first scene, and the reader can only get it in Arc 6, retroactively. A second meaning sits under *"Nothing is perfect"*: a porter carries things.
 
-The plant available: `arc-00.md`'s butterfly chain has *"a researcher (revealed in Arc 6 to be Eli's future physics teacher) **props a door open** briefly."* He is the man who opened the door.
-
-| Name | What it plants |
-|---|---|
-| **Mr. Porter** | A porter **is** a doorkeeper (Latin *porta*, gate). The man who propped the door open has been called the doorkeeper since his first scene; the reader can only get it in Arc 6, retroactively. A second meaning sits under *"Nothing is perfect"* — a porter carries things. |
-| **Mr. Doran** | Irish, locally plausible, with "door" audible inside it without announcing itself. Ó Deoradháin means **"exile, stranger"** — which lands on *"spaces not originally built for them"* from his own profile. |
-| **Mr. Ostrowski** | Carries nothing. Still available. |
-
-**Recommendation: Porter.** Doran if Porter feels catchable.
-
-**Author's call:**
+`characters/physics-teacher.md` to be updated — it currently reads *"**Name:** TBD — will arrive when he starts speaking on the page."*
 
 ## 11 ✅ SETTLED — one scene, one habit, the phrase
 
