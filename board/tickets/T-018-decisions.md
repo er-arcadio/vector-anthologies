@@ -1,128 +1,41 @@
 ---
-title: "T-018 Decisions — naming the framework Contsu"
+title: "T-018 Decisions — the unnamed framework"
 ticket: T-018
 gate: G6 (canon change)
 status: awaiting author
 ---
 
-# T-018 — six decisions
+# T-018 — what your answer settled, and two things left
 
-Origin of powers: **unchanged.** `arc-00.md` stands. Real religion is out, the Book of Contsu is in.
+**Decision 1, answered 2026-12-18:** the framework is **never named**. Its principles are followed. The Book of Contsu is never referenced, quoted or alluded to in Vector. What the reader sees is how Eli operates, how he was raised, and what he learns — *"a point of spiritual equilibrium that Vector mostly has intuition towards, but fully finds throughout his time on the pages."*
 
-Reasoning, the full reference audit and the proposed text are in `T-018-spec.md`.
+That reverts to your own standing instruction in `moral-framework.md` (*"don't import that project's content wholesale; treat this file as Vector's own (looser, unnamed) version"*), and it closes three of the six old decisions outright.
 
-**★ = blocks the others.** Decision 1 decides how much of this Vector owns versus borrows.
-
----
-
-## The good news first
-
-**Exactly one real-religion reference exists in all of canon and all prose.** I audited `story-bible/`, `stories/`, `writing-guide/` and `themes/` for priest, parish, church, Catholic, mass, prayer, God, faith, saint, scripture and twenty other terms. The only live hit is one clause in `the-name-first.md`:
-
-> *"the good plates, the ones with the gold rim that only came out for birthdays and the one time the parish priest visited"*
-
-Everything else that matched is **"the playing god ceiling"** (a metaphor, not a belief) or the **angel/devil visual coding** (see decision 5). So this is a small change, not a rework.
-
-**And `moral-framework.md` is already describing Contsu.** It reads: *"A separate creative property, developed in its own repo, explores a full non-theistic moral/spiritual framework (a code of cause-and-effect ethics, practiced through small ritual rather than doctrine) in complete detail."* Its status line says *"shape decided, name and specific text still open."* You are not adding a religion. You are **naming the one that has been in the bible all along.**
+Reasoning and proposed text: `T-018-spec.md`.
 
 ---
 
-## 1 ★ How tightly is Vector coupled to the Book of Contsu?
+## Settled by your answer
 
-Your own instruction in `moral-framework.md` currently says the opposite of importing it:
-
-> *"Vector's world borrows the shape of that idea... **without necessarily matching that other project's specific text, name, or branding. Don't import that project's content wholesale**; treat this file as Vector's own (looser, unnamed) version of the idea, and update it independently as it develops."*
-
-Naming it Contsu overrides that. The question is how far.
-
-| | What it means | Risk |
-|---|---|---|
-| **(a) Shared name, loose content** | Vector calls it Contsu. Vector's canon defines only what appears on the page — a phrase, a gesture, a symbol. Doctrine lives in the other repo and Vector never quotes it. | None. Vector can be written today. |
-| **(b) Shared canon** | The Book of Contsu is authoritative. Vector quotes it and conforms to it. | **Vector can't be drafted past a Contsu reference until that book is written.** The repo is currently empty. |
-| **(c) Full merge** | One continuity. Contsu's cosmology explains things in Vector. | Large. And it starts explaining things the story refuses to explain. |
-
-**Recommended: (a).** It gives you the name, costs nothing, and keeps your original instinct intact — that instinct was right. Era 1 never explains the framework anyway, so Vector needs the *name* and a handful of surface details, not the doctrine. (b) becomes available later for free; (c) never does, because it would make the framework an explanation.
-
-**Author's call:**
+| | |
+|---|---|
+| **1. Coupling** | Name withheld entirely. Vector works from the three principles already summarised in `moral-framework.md` — cause and effect, presence/gratitude/non-attachment, compassion through connectedness. It never needs the book, so the book being unwritten blocks nothing. |
+| **2. What fills the religion space** | Nothing. There is no institution, no tradition with a name, nothing to belong to. There are only people who do certain things and people who don't. |
+| **3. Vocabulary** | **Void — there is none.** My earlier proposal ("the Book of Contsu", "keeping Contsu", "a Contsu household") is withdrawn. No term enters the prose. |
+| **5. Angel/devil coding** | Reader-only. The bible may say "angel-coded"; no character ever does, because this world has no angels to compare anyone to. |
+| **6. Public perception** | The "debt" reframe stands and works *better* unnamed — people object to Vector on cause-and-effect grounds without any framework being invoked. Text in the spec. |
 
 ---
 
-## 2 ★ What fills the space where real religions were?
-
-A Jersey City with no Catholicism, Islam or Judaism is a real alternate-world choice, and it has one visible cost worth naming: **a Dominican and Cuban family with no Catholic texture at all.** No Altagracia (the Dominican patroness — which is why that name died), no Caridad, no quinceañera mass, no Ash Wednesday.
-
-(a) **Contsu is the world's dominant tradition** — it occupies the cultural slot religion occupies here, worldwide
-(b) **Contsu is one of several invented traditions**; the others exist and go unnamed
-(c) **The world is broadly secular** and Contsu is a text and a practice rather than a religion
-
-**Recommended: (c), shading into (a).** `moral-framework.md` already calls it *"ambient, not universal"* and *"part of the cultural water, not a plot point."* A practice rather than a religion is the lightest thing to write and the hardest to get wrong, and it keeps the framework non-theistic without you having to build a world religion you did not ask for.
-
-**Author's call:**
-
----
-
-## 3 Practitioner vocabulary — and one consequence
-
-Because the framework is *"practiced through small ritual rather than doctrine,"* **there is no clergy.** Which means the parish priest cannot simply become a Contsu priest — there is nobody to visit the house. The line has to change in kind, not swap a noun.
-
-Minimum set, so three different writers don't invent three versions:
-
-- The text: **the Book of Contsu**
-- The practice: **keeping Contsu** / a **Contsu household**
-- A practitioner: no special word — people just keep it or they don't
-- **No clergy, no building, no congregation, no service**
-
-**Recommended:** adopt as written, and add nothing else until a story actually needs it. Every term invented in advance is one a writer has to honour later.
-
-**Author's call:**
-
----
-
-## 4 The one line that changes
-
-Current:
+## 4 The one prose line — now easy
 
 > *"...the good plates, the ones with the gold rim that only came out for birthdays and **the one time the parish priest visited**."*
 
-With no clergy, the occasion has to change. Proposed:
+Becomes:
 
 > *"...the good plates, the ones with the gold rim that only came out for birthdays and **the week after his grandfather died**."*
 
-Better than a swap: it's more intimate, it plants family history, it's a Contsu-shaped beat (`moral-framework.md` has the framework showing in *"the way someone marks a loss or a decision"*), and it quietly sets up the grandfather's shop — which is already in Héctor's backstory.
-
-**Recommended: as proposed.** That draft is flagged and slated for rewrite anyway, so the edit is nearly free.
-
-**Author's call:**
-
----
-
-## 5 The angel/devil coding — a register split to make deliberate
-
-`suit-evolution.md` has *"Color arc — angel/god coding."* `eli-reyes.md` has Vector *"coded like an angel or a god walking among people."* In a non-theistic world, **no character would use those words.** The reader reads white-and-gold as angelic because of our visual literacy; in-world nobody has that vocabulary.
-
-Workable, but it needs to be deliberate:
-
-(a) **Reader-only coding.** The angel/devil read is the reader's, never spoken in-world. Bible notes say "angel-coded"; no character ever does.
-(b) **Give the world its own words** for the same shapes.
-(c) **Drop the coding.**
-
-**Recommended: (a).** It costs nothing and is quietly better — the reader sees a figure the characters have no name for.
-
-**Author's call:**
-
----
-
-## 6 The public-perception line — this one gets *better*
-
-`eli-reyes.md` currently says:
-
-> *"Some **religious and religious-adjacent people** in-world take this literally and read Vector as the devil, a monster, a vigilante with no right to judge anyone — a real, standing public perception."*
-
-Under Contsu there are no religious objectors in that sense. But the replacement is sharper than the original. Contsu is **cause-and-effect ethics** — what you put out returns. So the objection becomes:
-
-> People who keep Contsu read a man who intervenes at this scale as someone accumulating a debt he cannot see, and interfering in a chain of consequence that was never his to touch. Not a monster. A man running up a bill. The objection is not that he is evil; it is that he is **owed**.
-
-That is a far better criticism of Vector than "vigilante with no right to judge." It's unanswerable, it's thematically fused to the playing-god ceiling, and it can sit in the background for seven arcs without anyone arguing it on the page.
+Not just a religion fix — it's now **one of Emely's practices on the page** (see decision 7, practice 5). A loss gets a week, and then it isn't marked again. Nobody explains it; the reader just sees the plates come out.
 
 **Recommended: as proposed.**
 
@@ -130,8 +43,50 @@ That is a far better criticism of Vector than "vigilante with no right to judge.
 
 ---
 
-## Unparked by this ticket
+## 7 ★ Emely's household practices — the one thing I need
 
-**T-010 #2 and #9** (whether real religion exists; Héctor's faith) resolve once decisions 1 and 2 land. Proposed for #9: **Héctor keeps Contsu the way he keeps everything — enrolled, unexamined, and not a topic.** The ledger is his real practice. Emely keeps it more actually.
+This is what makes your answer writable. If the framework is never named and lives in how Eli was raised, then it has to be **a specific, small set of things his mother made the family do** — recurring, visible, never explained. Without that, a writer has nothing to put on the page.
 
-**T-017** unparks too. It stays open for your review; no new work started on it.
+Proposed set. Each encodes one principle and none is ever named as a practice by anyone:
+
+| | The practice | What it encodes |
+|---|---|---|
+| **1** | Before eating, each person names one thing the day gave them. Not thanks to anyone — just naming. | presence, gratitude |
+| **2** | Anything that comes into the house means something leaves it that week. A gift received is a thing given away. | cause and effect, non-attachment |
+| **3** | Nothing borrowed goes back in the condition it came in. It goes back better. | cause and effect |
+| **4** | Nobody is named in the house when they aren't in it, unless you'd say it to them. | compassion, connectedness |
+| **5** | A loss gets a week — the good plates, every night — and then it isn't marked again. | non-attachment; grief has a shape and an end |
+
+**Why five and not more:** every practice invented is one a writer has to honour in every household scene for nine arcs. These are enough to make the house feel like a house with rules, and few enough to track.
+
+**Recommended:** take 1, 2 and 5 as certain — 1 because it recurs cheaply at any meal, 2 because it's the cause-and-effect principle in a form a child can perform without understanding, 5 because it's already doing work in decision 4. Treat 3 and 4 as optional.
+
+**Author's call:**
+
+---
+
+## 8 ★ Does Era 1's "never confronted" rule change?
+
+`moral-framework.md` currently says of Era 1: *"**Never rationalized.** No character argues for it, defends it, or has their faith in it tested on the page during Era 1."*
+
+You've now said Eli *finds* this equilibrium across the pages. Those pull against each other unless the distinction is made explicit.
+
+**Proposed rule:**
+
+> The framework is never **explained, argued or defended** on the page in Era 1 — not by Eli, not by anyone. What changes is **his relationship to the practices**, shown only through whether and how he performs them. A boy doing a thing because his mother makes him, a young man doing it alone and getting it wrong, a man doing it for someone else — that is the whole arc, and no one ever says what it is.
+
+Growth without doctrine. Keeps your original rule intact and gets you the arc.
+
+**Recommended: as proposed.**
+
+**Author's call:**
+
+---
+
+## What this unlocked — read the spec §3 if nothing else
+
+Making the scaffolding specifically **his mother's practices** rather than ambient culture does something to Arc 8 that I don't think was available before. `moral-framework.md` has that arc *"strip that scaffolding away"* and asks *"does his moral compass survive its absence intact?"*
+
+If the scaffolding is five things a dead woman made him do, then Arc 8 isn't culture shock. It's a man alone on a planet with no one to perform his mother's practices for, working out whether they were ever true or just hers.
+
+That is grief and philosophy running on the same track, and it costs nothing — both halves are already in your bible.
