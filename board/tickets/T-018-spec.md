@@ -58,21 +58,38 @@ It also sharpens Era 2's purposelessness (T-017): a man who has lost the person,
 
 ---
 
-## 4. The practices
+## 4. The practices — taken from the Book of Contsu, with the names stripped
 
-Five, proposed in decision 7. Each encodes one of the three principles. **None is ever named as a practice by anyone, in any arc.** They are simply what this family does.
+**My earlier five invented practices are withdrawn.** The Book of Contsu already defines them, already scaled for a child, and already with spoken phrases — which is the part that matters for prose. From `children/transmission.md`, Ages 0–6, *"the six practices as short, repeated parent-and-child routines, no mythology attached"*:
 
-1. **Before eating, each person names one thing the day gave them.** Not thanks to anyone — just naming. *(presence, gratitude)*
-2. **Anything that comes into the house means something leaves it that week.** A gift received is a thing given away. *(cause and effect, non-attachment)*
-3. **Nothing borrowed goes back in the condition it came in. It goes back better.** *(cause and effect)*
-4. **Nobody is named in the house when they aren't in it, unless you'd say it to them.** *(compassion, connectedness)*
-5. **A loss gets a week — the good plates, every night — and then it isn't marked again.** *(non-attachment; grief has a shape and an end)*
+| Emely's household routine | The phrase | Principle |
+|---|---|---|
+| A shared quiet minute | *"Quiet hands, quiet feet, sit with me."* | presence |
+| A bedtime recount, in order | *"First this happened, then this, then this."* | cause and effect |
+| A pebble dropped into a bowl of water for something upsetting that day | *"Let it sink, let it go."* | non-attachment |
+| The family meal, scaled down | *"Tell us one true thing."* | connectedness, honesty |
+| Handing over a small object, open palm | *"Open hand, given away — kindness finds its way."* | compassion |
+| Nightly, before sleep | *"One good thing. What made you smile today?"* | gratitude |
 
-**Why these forms.** Each is performable by a child who doesn't understand it, which is the point — Eli does them for years before any of them mean anything. Each is visible without dialogue. None requires belief, an object, a place or a word, so none of them smuggles a religion back in.
+**The names do not come with them.** Their Contsu names are vocabulary, and vocabulary is what decision 1 forbids. In Vector these are not six practices with names — they are **six things Emely made the family do**, and nobody in the story ever groups them, counts them, or calls them anything.
 
-**Practice 2 is the load-bearing one.** It's cause-and-effect reduced to something an eleven-year-old can do with his hands, and it sits directly under the playing-god ceiling: a man who has learned since childhood that nothing arrives free is the right man to refuse a power that would let him take anything.
+**Why this is better than what I proposed.** The phrases are the asset. A practice is furniture; a phrase is a line of dialogue that can recur for nine arcs and change meaning every time it is said. *"One good thing"* from a mother to an eleven-year-old, from a sixteen-year-old refusing to answer, from a man alone in a room in 2020, from Eli to someone else on another planet — that is four scenes already written into the project, and none of them needs a word of explanation.
+
+**The pebble is the one to watch.** *"Let it sink, let it go"* is a physical object with a visible action, which makes it the one practice that can appear in a scene with no dialogue at all. It is also the one most able to turn: a man who can move matter with his mind, dropping a pebble into water because his mother told him to.
 
 ---
+
+## 4b. What Eli has, and what he was never given
+
+`children/transmission.md` stages the material by age: practices from 0–6, picture-book stories at 6–9, the full anthology at 9–12, and cosmology deliberately withheld until 12+, *"at the rite itself, not before."*
+
+**Vector takes the first stage only.** Eli has the routines and the phrases. He does not have the cosmology, the Code, the morals as named things, or the rite — none of that is in this story, which is what keeps decision 1 honest.
+
+And that is precisely why the arc the author described works:
+
+> *"a point of spiritual equilibrium that Vector mostly has intuition towards, but fully finds throughout his time on the pages"*
+
+**He was given the habits and never the explanation.** That is not a gap in his upbringing to be fixed — it is the engine. A man who has performed cause-and-effect with his hands since he was four, and never once been told what it was for, has exactly the intuition-without-understanding the author is describing. The finding is his to do, over nine arcs, because nobody ever handed it to him.
 
 ## 5. Eli's arc through them
 

@@ -43,27 +43,17 @@ Not just a religion fix — it's now **one of Emely's practices on the page** (s
 
 ---
 
-## 7 ★ Emely's household practices — the one thing I need
+## 7 ✅ SETTLED — the practices come from your book, de-named
 
-This is what makes your answer writable. If the framework is never named and lives in how Eli was raised, then it has to be **a specific, small set of things his mother made the family do** — recurring, visible, never explained. Without that, a writer has nothing to put on the page.
+**My five invented practices are withdrawn.** `children/transmission.md` already has them, already child-scaled, already with the spoken phrases:
 
-Proposed set. Each encodes one principle and none is ever named as a practice by anyone:
+> *"Quiet hands, quiet feet, sit with me."* · *"First this happened, then this, then this."* · A pebble into a bowl of water — *"Let it sink, let it go."* · *"Tell us one true thing."* · Open palm — *"Open hand, given away."* · *"One good thing. What made you smile today?"*
 
-| | The practice | What it encodes |
-|---|---|---|
-| **1** | Before eating, each person names one thing the day gave them. Not thanks to anyone — just naming. | presence, gratitude |
-| **2** | Anything that comes into the house means something leaves it that week. A gift received is a thing given away. | cause and effect, non-attachment |
-| **3** | Nothing borrowed goes back in the condition it came in. It goes back better. | cause and effect |
-| **4** | Nobody is named in the house when they aren't in it, unless you'd say it to them. | compassion, connectedness |
-| **5** | A loss gets a week — the good plates, every night — and then it isn't marked again. | non-attachment; grief has a shape and an end |
+In Vector these are six things Emely made the family do. **Their Contsu names never appear**, nobody groups or counts them, and no one explains any of them.
 
-**Why five and not more:** every practice invented is one a writer has to honour in every household scene for nine arcs. These are enough to make the house feel like a house with rules, and few enough to track.
+The phrases are the real asset — a phrase recurs for nine arcs and changes meaning each time it's said. *"One good thing"* from a mother to a boy, from a sixteen-year-old refusing to answer, from a man alone in 2020, from Eli to someone on another planet: four scenes, no explanation needed.
 
-**Recommended:** take 1, 2 and 5 as certain — 1 because it recurs cheaply at any meal, 2 because it's the cause-and-effect principle in a form a child can perform without understanding, 5 because it's already doing work in decision 4. Treat 3 and 4 as optional.
-
-**Author's call:**
-
----
+**One thing worth knowing:** your book stages cosmology for 12+, *"at the rite itself, not before."* Vector takes **only the 0–6 practices**. Eli has the routines and never the explanation — which is exactly why he has intuition toward the equilibrium and has to find the rest himself. The gap isn't a hole in his upbringing; it's the engine of the arc you described.
 
 ## 8 ★ Does Era 1's "never confronted" rule change?
 
