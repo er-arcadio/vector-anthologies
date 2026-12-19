@@ -10,7 +10,7 @@ status: name, job, want, dates and drafting rule settled (T-010). Need, gap and 
 
 -   **Heritage:** Dominican. Texture, never subject — nobody explains the family to the reader (T-010 decision 1). `Reyes` carries it without comment.
 
--   **Work:** PATH / NJ Transit **track-and-signal maintenance**. Union. **Day tour by seniority**, so family dinners are normal and the household's silences come from a 4am alarm, not an absence. He maintains infrastructure nobody notices unless it fails. (T-010 decision 6.)
+-   **Work:** PATH / NJ Transit **track-and-signal maintenance**. Union. **Day tour by seniority**, so family dinners are normal and the household's silences come from a 5am alarm, not an absence. He maintains infrastructure nobody notices unless it fails. (T-010 decision 6.)
 
 -   **Family history:** His own father's shop — he worked it "four to close" from his teens. The shop **closed c. 1991**, when he was in his mid-twenties; the building is now something else. He did not inherit it and could not have saved it, which is exactly why he tells stories about it at dinner. (T-010 decision 13; dates provisional per `../plot-outline/era-1-overview.md`.)
 
@@ -66,3 +66,7 @@ In the existing draft: "My father made a joke about the PATH train finally doing
 -   `eli-reyes.md` — "His father" paragraph; the displacement reading supersedes "catalogued."
 -   `../moral-framework.md` — why his observance is participation.
 -   `../../board/tickets/T-010-decisions.md`, `T-010-proposal.md` §2 — sources.
+
+## A note on the alarm
+
+The 5am alarm is proposed texture from `../../board/tickets/T-010-proposal.md`, not a settled decision. It is set at 5am rather than 4am so it does not contradict the author's own slate: `../plot-outline/era-1-overview.md` has "Cleanup" begin with a 2am surge and three hours of work before his parents wake. If the alarm hour ever needs to move, the slate is canon and this line yields to it.
