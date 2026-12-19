@@ -133,7 +133,7 @@ The arc where he says no first. Life is already chaotic for a sophomore; the pow
 ### "Cleanup"
 
 - **Main character:** Eli Reyes — 04/2012
-- **Main problem:** He destroys his own bedroom with his mind at 2am and has to make the room look normal before his parents wake up.
+- **Main problem:** He destroys his own bedroom with his mind at ~1am and has to make the room look normal before his parents wake up.
 - **Obstacles:**
   - Zero control — it happened *at* him, out of frustration, not by choice.
   - Three hours of physical work with no help and no explanation available.

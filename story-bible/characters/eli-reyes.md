@@ -6,6 +6,7 @@ related: [eli-character-arc, eli-reyes-journey-worksheet]
 
 # Eli Reyes — Vector
 
+-   **Born 13 March 1996** (Pisces). Turns sixteen on **Tuesday 13 March 2012** — the date the existing draft fixes as *"a Tuesday in March"*, and the month `../power-system/onset-timeline.md` gives for his onset (03/2012). The tremor at the birthday table and the arrival of the power are the same event.
 -   **Age:** 16 through 27+. Looks 2-3 years younger from Arc 6 onward due to body control slowing aging.
 
 -   **Appearance:** Dark-skinned Latino-American. Jersey City, NJ. Visibly more muscular and physically confident from Arc 3 onward.
@@ -47,3 +48,14 @@ related: [eli-character-arc, eli-reyes-journey-worksheet]
 -   **His father:** Named **Héctor** --- see `hector-reyes.md` (his cataloguing of Eli below is displacement, not dislike). Does not know until Arc 6. The dinner table scene in Arc 5 --- delivering his verdict on Vector's killing without knowing --- is the tragic irony peak. **Arc 6:** Finds out everything simultaneously, including that his wife knew. **The admission:** He admits he suspected --- not that he knew, that he wondered and chose not to look too closely. A man who catalogued his son's inadequacies noticed the changes: the sudden confidence, the deepened absence, the gap between performance and person. Chose not to examine them. His failure is avoidance dressed as standards. **His arc:** Denial → grief cracking the armor → slow painful work of seeing his son clearly → something approaching honest connection in Arc 7 that isn't repair but is real.
 
 -   **His friends:** Real but surface-level. They accept the Irish goodbye as just how Eli is. Nobody suspects anything. Arc 6 identity reveal forces them to reconcile their version of him with what they've seen on the news.
+
+## On the Pisces reading
+
+Not astrology in the world — no character casts a chart and nothing in the story turns on it. It is a note for the drafter, because the sign happens to describe the character and can quietly inform how he is written.
+
+-   **The last sign, and the last to arrive.** Pisces closes the zodiac; Eli's onset is the longest latency in `../power-system/onset-timeline.md` (~4.5 years) and lands nearly last. The boy born on the final days of the final sign is the last of the twelve to manifest.
+-   **Dissolution of boundary.** Pisces is the sign of the self dissolving into the whole. His power is *subatomic control of external matter* — the literal erasure of the line between his will and the world — and the playing-god ceiling is the question of where he stops and everything else begins. His ethics and his physics are the same thing (`../power-system/physical-consequences-and-canon.md`), which is a Piscean problem stated in physics.
+-   **The two fish, swimming opposite.** A man who could reshape reality and spends nine arcs choosing not to. The glyph is the character.
+-   **Compassion through connectedness** is Pisces' core and is also the third principle of the household framework (`../moral-framework.md`). He was raised inside the thing his sign is named for.
+-   **The shadow fits too:** escapism and martyrdom. Era 2's purposelessness and the self-sacrifice of being Vector at scale are both the Pisces shadow, not the Pisces virtue.
+-   **Why not Aries.** The only other candidate (Tuesday 27 March) would make him the initiator, the first to act, the one who charges. Arc 1 is *"the arc where he says no first."* An Aries Eli fights Brick in week one and there is no story.

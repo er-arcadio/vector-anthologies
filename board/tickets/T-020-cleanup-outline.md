@@ -272,7 +272,9 @@ Nothing in this outline requires a canon change. If you take Q1's recommendation
 
 ## 6. Open questions
 
-Each answerable in one line. Recommendations are mine; the decision is yours.
+**Resolved 2026-12-19. The author took the recommendations on Q1, Q2, Q3 and Q5–Q10, and answered Q4 with an addition (below).** The original questions and recommendations are kept for the record.
+
+Settled, therefore: surge at ~1:00am keeping the slate's three hours · the room passes from the doorway in the dark only · **she knocks within ninety seconds and he lies to her face** · the rented top floor of a two-family · the March birthday appears as one unstated notebook line · Porter offstage · Cory omitted · ending in the kitchen on the morning question · title kept.
 
 **Q1 — The clock does not add up.** The slate says the surge is at 2am and the cleanup takes three hours. `story-bible/characters/hector-reyes.md` fixes a **4am alarm**, which leaves two hours.
 (a) Keep 2am, accept two hours, drop "three hours." (b) Move the surge to ~1:00am and keep three hours. (c) Move the alarm later.
@@ -289,6 +291,26 @@ Each answerable in one line. Recommendations are mine; the decision is yours.
 **Q4 — Does he use it on purpose once?**
 (a) Yes, once, and it works for half a second and makes things worse. (b) No — pure manual labour, and the restraint is the point.
 **Recommend (a)** — it is the reversal, it is the only beat where his own weakness causes the obstacle, and it establishes the Arc 5 failure mode six years early with furniture instead of a man.
+
+**Q4 — ANSWERED BY THE AUTHOR: yes, and something bursts into particles.**
+
+*"When for Q4 it goes worse, something should explode into particles — a pillow, a book, etc. — to foreshadow what he does later."*
+
+This is canon-supported and it reaches further than foreshadowing. `story-bible/power-system/physical-consequences-and-canon.md`:
+
+> *"He is disrupting coherence — severing electromagnetic bonds that hold matter in organized form without triggering nuclear release. Matter loses its arrangement, not its existence. **Particle fog: the atoms are still there, drifting, no longer organized into the pattern that made them a person or an object.**"*
+
+That is **subatomic deconstruction**, and it is how he kills Shockwave in Arc 5 — the fog in that scene is this. So the Arc 1 beat is not a hint at the Arc 5 act; it **is** the Arc 5 act, at a trivial scale, six years and a person apart. A reader who reaches the killing remembers a pillow.
+
+**Three constraints, all binding:**
+
+1. **It must be involuntary and never repeated.** `arc-by-arc-power-progression.md` places subatomic deconstruction at Stage 1 in **Arc 3**, age 19–21. He cannot have it in April 2012. It happens *at* him, once, the way the room did — and he never manages it again in Era 1, however hard he later tries. He will not know what it was for seven years.
+2. **The object: the pillow.** It is in his hands, it is the thing you hold when you cannot sleep, and a cloud of down and fibre is the one mess in the room that cannot be bagged. A book would scatter paper, which is sweepable; the pillow is not.
+3. **It makes the cleanup worse, which is the whole point of Q4.** Matter loses its arrangement, not its existence — so the pillow does not vanish. It becomes a fog that hangs, then settles as a fine layer over every surface in a room he has already cleaned once. Bond energy only, so warmth and the smell of scorched feather, nothing dangerous. **He now has to clean the room a second time, and the second cleaning has no object to remove — only a film on everything.**
+
+That lands directly on Q2's recommendation: a room that passes from the doorway in the dark is exactly what a settled layer of pillow produces. It is also the first time the story's title stops being about tidying.
+
+**Write it with no wonder and no understanding.** He does not think *particles* or *atoms*; he has no frame for it. A pillow was there and then the air was full of something and his face was warm. The narration knows what it was. The boy does not.
 
 **Q5 — Where do they live?**
 (a) The rented top floor of a two-family on a street of two-families. (b) An apartment in a walk-up. (c) Leave unspecified.
