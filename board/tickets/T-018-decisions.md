@@ -37,25 +37,27 @@ Becomes:
 
 Not just a religion fix — it's now **one of Emely's practices on the page** (see decision 7, practice 5). A loss gets a week, and then it isn't marked again. Nobody explains it; the reader just sees the plates come out.
 
-**Recommended: as proposed.**
-
-**Author's call:**
+**Author's call: "sounds good to me."** Settled.
 
 ---
 
-## 7 ✅ SETTLED — the practices come from your book, de-named
+## 7 ✅ SETTLED — distributed across three tiers, not all Emely's
 
-**My five invented practices are withdrawn.** `children/transmission.md` already has them, already child-scaled, already with the spoken phrases:
+**Author's correction accepted.** The practices are not all in the household, and Emely's gift is deliberately incomplete — *"families aren't perfect. His mother is no exception."*
 
-> *"Quiet hands, quiet feet, sit with me."* · *"First this happened, then this, then this."* · A pebble into a bowl of water — *"Let it sink, let it go."* · *"Tell us one true thing."* · Open palm — *"Open hand, given away."* · *"One good thing. What made you smile today?"*
+**Emely's household** (performed for years without understanding): the bedtime recount · the pebble, **big things only, once or twice a year** · **birthdays with a confession before the candles** · *"Morning, Eli. What are you grateful for today?"*
 
-In Vector these are six things Emely made the family do. **Their Contsu names never appear**, nobody groups or counts them, and no one explains any of them.
+**Learned across the arcs:** Trace at adult depth from **Mr. Porter** · **Still in Colombia** · Gratitude deepened in Colombia · **Nurture in Era 2**, the mentor arc, held back so the last practice he learns is the only one requiring other people.
 
-The phrases are the real asset — a phrase recurs for nine arcs and changes meaning each time it's said. *"One good thing"* from a mother to a boy, from a sixteen-year-old refusing to answer, from a man alone in 2020, from Eli to someone on another planet: four scenes, no explanation needed.
+**Contsu names never appear.** Nobody groups, counts or names them.
 
-**One thing worth knowing:** your book stages cosmology for 12+, *"at the rite itself, not before."* Vector takes **only the 0–6 practices**. Eli has the routines and never the explanation — which is exactly why he has intuition toward the equilibrium and has to find the rest himself. The gap isn't a hole in his upbringing; it's the engine of the arc you described.
+**Two things your notes unlocked:**
 
-## 8 ★ Does Era 1's "never confronted" rule change?
+**Birthdays were already written.** `the-name-first.md` *is* a sixteenth-birthday scene — the cake, the candles, *"the good plates... that only came out for birthdays."* Moving the connectedness practice there means the practice is already on the page and merely unnamed. A confession owed before the candles, in a house where the father withholds and the son is three years into hiding what he can do, is the whole family in one beat.
+
+**Emely structurally cannot teach stillness**, and the reason is in your own prose: *"the little TV... my mother kept on low during dinner because she said a silent house made her nervous."* Silence frightens her. So the one practice she cannot hand on is the one requiring a quiet room — and he goes and finds it in Colombia, months after she dies, from strangers. `arc-06.md` already says those sessions *"surface what he's been filing away."* Nobody says it. The reader assembles it.
+
+## 8 ✅ SETTLED — Era 1's "never confronted" rule change?
 
 `moral-framework.md` currently says of Era 1: *"**Never rationalized.** No character argues for it, defends it, or has their faith in it tested on the page during Era 1."*
 
@@ -67,9 +69,7 @@ You've now said Eli *finds* this equilibrium across the pages. Those pull agains
 
 Growth without doctrine. Keeps your original rule intact and gets you the arc.
 
-**Recommended: as proposed.**
-
-**Author's call:**
+**Author's call: "the proposal is correct."** Settled.
 
 ---
 

@@ -58,55 +58,72 @@ It also sharpens Era 2's purposelessness (T-017): a man who has lost the person,
 
 ---
 
-## 4. The practices — taken from the Book of Contsu, with the names stripped
+## 4. Where the practices come from — three tiers
 
-**My earlier five invented practices are withdrawn.** The Book of Contsu already defines them, already scaled for a child, and already with spoken phrases — which is the part that matters for prose. From `children/transmission.md`, Ages 0–6, *"the six practices as short, repeated parent-and-child routines, no mythology attached"*:
+Author's correction, 2026-12-18: *"not all the practices need to be found at the household by either parent — Eli should hold some values as virtues, close to his identity. Others, he should have learned through practice even if he didn't fully understand why yet. Others still, he should learn through growing up across the arcs and eras."*
 
-| Emely's household routine | The phrase | Principle |
+And: *"families aren't perfect. His mother is no exception — maybe some principles are instilled but not all the ones he needs."*
+
+So the practices are **distributed**, and Emely's gift is deliberately **incomplete**. The six come from `children/transmission.md` (Ages 0–6, *"short, repeated parent-and-child routines, no mythology attached"*); their Contsu names never appear in Vector.
+
+### Tier 1 — Temperament. Already his, never taught.
+
+Not a practice and not performed. The orientation he arrives with, which the household routines happen to fit. This is why the practices take at all, and why he has *intuition toward the equilibrium* before he understands any of it.
+
+### Tier 2 — Emely's household. Performed for years without understanding.
+
+| Routine | The phrase | Principle | Rhythm |
+|---|---|---|---|
+| A bedtime recount, in order | *"First this happened, then this, then this."* | cause and effect | nightly, childhood |
+| A pebble dropped into a bowl of water | *"Let it sink, let it go."* | non-attachment | **big things only — once or twice a year** |
+| Birthdays, no matter what else is happening | a confession before the candles are blown out | connectedness | yearly, every member |
+| Every morning | *"Morning, Eli. What are you grateful for today?"* | gratitude | daily |
+
+Two changes from the book's child versions, per the author:
+
+- **Release is rare.** Not a daily pebble — kept for big things, once or twice a year. That makes each instance an event, and it means the reader has seen it perhaps five times across Era 1 rather than fifty. A rare ritual carries weight a daily one cannot.
+- **Integrate moved from the family meal to birthdays**, with a confession before the candles. This is the strongest single change in the ticket, because **the scene already exists.** `the-name-first.md` is a sixteenth-birthday scene: the cake, the candles, *"the good plates, the ones with the gold rim that only came out for birthdays."* The practice is already on the page; it just has not been named as one. A confession owed before the candles, in a house where the father withholds and the son is three years into hiding what he can do, is the whole family in one beat.
+
+### Tier 3 — Learned across the arcs. Not at home, and not explained.
+
+| Practice | Where | Already in canon |
 |---|---|---|
-| A shared quiet minute | *"Quiet hands, quiet feet, sit with me."* | presence |
-| A bedtime recount, in order | *"First this happened, then this, then this."* | cause and effect |
-| A pebble dropped into a bowl of water for something upsetting that day | *"Let it sink, let it go."* | non-attachment |
-| The family meal, scaled down | *"Tell us one true thing."* | connectedness, honesty |
-| Handing over a small object, open palm | *"Open hand, given away — kindness finds its way."* | compassion |
-| Nightly, before sleep | *"One good thing. What made you smile today?"* | gratitude |
-
-**The names do not come with them.** Their Contsu names are vocabulary, and vocabulary is what decision 1 forbids. In Vector these are not six practices with names — they are **six things Emely made the family do**, and nobody in the story ever groups them, counts them, or calls them anything.
-
-**Why this is better than what I proposed.** The phrases are the asset. A practice is furniture; a phrase is a line of dialogue that can recur for nine arcs and change meaning every time it is said. *"One good thing"* from a mother to an eleven-year-old, from a sixteen-year-old refusing to answer, from a man alone in a room in 2020, from Eli to someone else on another planet — that is four scenes already written into the project, and none of them needs a word of explanation.
-
-**The pebble is the one to watch.** *"Let it sink, let it go"* is a physical object with a visible action, which makes it the one practice that can appear in a scene with no dialogue at all. It is also the one most able to turn: a man who can move matter with his mind, dropping a pebble into water because his mother told him to.
+| **Trace, at adult depth** | **Mr. Porter** | Emely gave the child version — *"first this happened, then this."* Porter is a man who has spent years tracing a single ripple back to its source: *"underneath the teaching there has been a question he couldn't answer: what did that Tuesday cost?"* Same practice, two depths. It lands properly in Arc 6, when Eli finds Porter's name in the paper trail and realises the man has been doing this the whole time. |
+| **Still** | **Colombia, Arc 6** | Already written. `arc-06.md`: *"Meditation as the retreat's bread-and-butter — he starts going because Iris is going and he's attracted to her. Slowly understands its significance. The sessions surface what he's been filing away. Pain before relief."* That is Still, acquired exactly as the author asked — through a person and a situation, not explicitly. |
+| **Gratitude, deepened** | **Colombia** | Instilled at home as a morning question; given back to him in a place where there is nothing to be grateful for and he has to find something anyway. |
+| **Nurture** | **Era 2, Arc 8** | `arc-08.md`: *"Eli becomes teacher rather than fighter... he can transfer understanding, not just possess it."* `six-practices.md` has Nurture as *"Unity is only real once it's enacted — belief alone doesn't move anything."* The mentor arc **is** Nurture, and holding it back until Arc 8 means the last practice he learns is the only one that requires other people. |
 
 ---
 
-## 4b. What Eli has, and what he was never given
+## 5. Why Emely cannot teach stillness — the finding
 
-`children/transmission.md` stages the material by age: practices from 0–6, picture-book stories at 6–9, the full anthology at 9–12, and cosmology deliberately withheld until 12+, *"at the rite itself, not before."*
+She is the one practice-giver who structurally cannot give Still, and the reason is already in the author's own prose. `the-name-first.md`:
 
-**Vector takes the first stage only.** Eli has the routines and the phrases. He does not have the cosmology, the Code, the morals as named things, or the rite — none of that is in this story, which is what keeps decision 1 honest.
+> *"the little TV on the counter, the one my mother kept on low during dinner because she said **a silent house made her nervous**"*
 
-And that is precisely why the arc the author described works:
+**Emely cannot be still.** Silence frightens her. So of the six, the one she was never able to hand on is the one that requires sitting in quiet with nothing playing — and that is not a hole to patch, it is a characterisation that was already written.
 
-> *"a point of spiritual equilibrium that Vector mostly has intuition towards, but fully finds throughout his time on the pages"*
+What it sets up costs nothing and pays enormously:
 
-**He was given the habits and never the explanation.** That is not a gap in his upbringing to be fixed — it is the engine. A man who has performed cause-and-effect with his hands since he was four, and never once been told what it was for, has exactly the intuition-without-understanding the author is describing. The finding is his to do, over nine arcs, because nobody ever handed it to him.
+- She dies in Arc 6. He runs to Colombia. **The thing he goes there and finds is the one thing she could not give him.**
+- `arc-06.md` already says the sessions *"surface what he's been filing away"* — and what he has been filing away, in that arc, is her.
+- He learns to sit in a silent room from strangers, months after the woman who could not bear one stopped being in the world. Nobody says this. The reader assembles it.
 
-## 5. Eli's arc through them
+That is grief and practice on the same track, and every component was already on the page — her nervousness, her death, the retreat, the meditation. It only needed the practices to be distributed rather than all hers.
 
-The spine, which no character ever articulates:
+---
+
+## 5b. Eli's arc through the practices
 
 | Where | What the reader sees |
 |---|---|
-| **Arcs 1–5** | He performs them because Emely makes him. Mechanical, unexplained, read by the reader as family quirks. Occasionally he resents them. |
-| **Arc 6, after her death** | The practices become unbearable or hollow. He stops, or does them alone and wrongly. This is where the reader first understands they were ever hers. |
-| **Colombia / Iris** | Someone outside the family does something structurally similar for entirely different reasons. First time he sees a *principle* where he had only ever seen a *habit*. |
-| **Arc 7** | Tested against Vinny — "what you put out returns to you" set against a man who put out almost nothing and was given everything, then lost it all anyway. The practice does not obviously survive the comparison. |
-| **Arc 8** | No scaffolding, no mother, no one to perform them for. He rebuilds from principle instead of habit, or doesn't. |
-| **Arc 9** | He does one of them for, or with, someone else. The equilibrium found rather than inherited. Not stated. |
-
-This is the "intuition toward it, fully finds it" arc, built entirely from material already in the bible.
-
----
+| **Arcs 1–5** | He performs the four household routines because Emely makes him. Mechanical, unexplained, read as family quirks. The pebble appears perhaps twice. Birthdays recur with their confession. |
+| **Arc 6, her death** | The routines stop, or he does them alone and wrongly. First time the reader understands they were ever hers. |
+| **Arc 6, Colombia** | Still arrives from strangers. Gratitude is tested where there is nothing to be grateful for. Iris does something structurally similar for different reasons — a principle where he had only seen a habit. |
+| **Arc 6, Porter** | Trace deepens from a child's recount into an adult's honest accounting, in the man who has been doing it since the day he propped a door. |
+| **Arc 7** | Tested against Vinny — *what you put out returns* set against a man who put out almost nothing, was given everything, and lost it anyway. The practice does not obviously survive the comparison. |
+| **Arc 8** | No scaffolding, no mother, no retreat. Nurture arrives last, and only because other people need him. |
+| **Arc 9** | He does one of them for, or with, someone else. Equilibrium found rather than inherited. Never stated. |
 
 ## 6. Era 1's rule, refined
 
