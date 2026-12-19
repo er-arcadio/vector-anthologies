@@ -1,6 +1,8 @@
 # CLAUDE.md — story-bible/characters/
 
-Protagonist-side named characters: `eli-reyes.md`, `iris.md`, `physics-teacher.md`, `vinny-black.md`.
+Protagonist-side named characters: `eli-reyes.md`, `emely-reyes.md`, `hector-reyes.md`, `iris.md`, `physics-teacher.md`, `vinny-black.md`.
+
+`emely-reyes.md` (the mother, **Emely**) and `hector-reyes.md` (the father, **Héctor**) were created 2026-12-18 from T-010. `physics-teacher.md` is now **Mr. Porter** — the name is a plant, see that file. Emely carries the four household practices Eli was raised in; read her file before writing any household scene.
 
 Villains are a separate roster — see `../villains/`, not here.
 

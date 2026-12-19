@@ -7,6 +7,12 @@ tags: [writing-guide, style, voice, tone]
 
 Consolidated from the original story bible's tone/genre notes and the craft instructions embedded throughout the arc-by-arc outline. Apply this to any short story added to `stories/`.
 
+
+## World rules that bind the prose
+
+- **No real religion exists in this world.** No priest, parish, church, mass, prayer, scripture, saint or God — as institutions, as practices, or as figures anyone invokes. The world's moral framework (`../story-bible/moral-framework.md`) is **never named** and never explained; it reaches the page only as things people do. See that file for the household practices and the rule governing them.
+- **No character uses the words angel, devil or god about anyone.** Vector reads as angel-coded and Vinny as devil-coded to the *reader*, by visual literacy the characters do not share. Write the shapes; let the reader do the naming. (The devil in Vinny's arc is a separate matter — a real entity in this world, not a religious metaphor.)
+
 ## Format
 
 Prose first, always. Novel/short-story form takes priority over any illustrated or hybrid treatment. A double-page illustration per chapter is a possible later layer — never a substitute for the prose doing the work.
