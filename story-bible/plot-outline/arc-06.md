@@ -25,6 +25,8 @@ tags: [plot, arc-6]
 
 -   Eli runs. Colombia. Four to six months. Meditation as the retreat's bread-and-butter --- he starts going because Iris is going and he's attracted to her. Slowly understands its significance. The sessions surface what he's been filing away. Pain before relief.
 
+-   **Practice note (T-018):** the retreat's meditation is where **Still** arrives — the one practice Emely could not teach ("a silent house made her nervous"), gotten from strangers after she dies. His daily gratitude (the morning question she asked) is tested where there is nothing to be grateful for. Nobody on the page names or explains either; the reader assembles it. Trace's adult depth arrives via the physics teacher's paper-trail conversation above. See `../moral-framework.md`, `../characters/emely-reyes.md`.
+
 -   **Iris:** Hookup begins as pure relief. Colombian local hookup too. Drift into friendship. Something true escapes before he can file it away. She receives it without making it a moment. Second hookup carries more meaning. Late night conversation: shared Jersey City origin, same field trip, opposite rooms. Then: she tells him she recognized his name before they met. He cannot be angry. The irony is exact.
 
 -   Joel Mara (Sound Manipulator): persuaded barely. Reappears on the right side in the final arc.

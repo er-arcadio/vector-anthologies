@@ -8,6 +8,8 @@ status: proposal — awaiting author decision. Nothing here is canon.
 scope: Eli's mother, Eli's father, the physics teacher, family heritage
 ---
 
+> **Superseded in part, 2026-12-18.** The worksheets below assume a Puerto Rican father and a Dominican mother. **Settled decision 1 is a Dominican father and a Cuban mother** (`T-010-decisions.md`). Where the two disagree, the decisions file wins; the birthplace and arrival-age details here were not carried into canon, and the bible is silent on both parents' origins beyond nationality.
+
 # T-010 Proposal — Name and Characterise the Family
 
 Everything below is a **proposal**. No existing file was modified. Where the bible says nothing, this document says "the bible is silent on this" rather than filling it in quietly.
