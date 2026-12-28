@@ -3,7 +3,7 @@ title: "Cleanup"
 tags: [story, arc-1, eli-reyes]
 story_type: arc-advancing
 canon_status: draft
-eval_status: unreviewed
+eval_status: flagged
 publish: false
 date: 2026-12-28
 ---
@@ -267,3 +267,16 @@ There's a saucer by her cup with some feathers in it. Five or six, the small cur
 She looks at me. She looks at my hand on the back of the chair, and I put it in my pocket. Then she gets down another cup, and fills it more than half with milk, and pours the coffee in on top. She picks up the saucer and moves it to the windowsill to make room, and puts the cup down in front of me.
 
 "Careful," she says. "It's hot."
+
+<!-- eval notes
+2026-12-28, first draft. Evaluated by lead-editor, not the drafter. Board read: cleanup.board-review.md
+
+Length 4,753 words, in the target band. Story shape complete. Present tense throughout.
+
+To fix in the next revision, together with the author's notes:
+- The dark test: the hall light is on, so it would light the room when he opens the door.
+- The desk cannot go four inches into plaster with the lath intact.
+- Smaller: arrows measured after the furniture moved; the drawer's direction; "already on the floor" versus wedged; Emely unheard on the creaking board; mixed units.
+
+New facts awaiting the author: the bookcase from Hector's father's shop; how much Emely knows; Mr. Wojcik; Eli taking French; Hector's crew starting at 5:30.
+-->
