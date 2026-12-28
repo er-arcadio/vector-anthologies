@@ -13,7 +13,7 @@ One row per decision. The lead appends here whenever the author approves, reject
 | 2026-12-17 | T-010 #4 | **Mother is a home health aide, two semesters short of the LPN licence.** | Answers why a physics kid ends up in a surgical residency. |
 | 2026-12-17 | T-010 #6 | **Father works PATH/NJ Transit track-and-signal**, union, day tour. | Supported by his PATH joke in the existing draft. |
 | 2026-12-17 | T-010 #7 | **Father's want: the two-family house** on his old block. | Makes his cataloguing of Eli a displacement. |
-| 2026-12-17 | T-010 #8 | **Father is named Héctor.** | Greek *ekhein*, 'to hold fast'. Willie, Ismael and Ángel rejected. |
+| 2026-12-17 | T-010 #8 | **Father is named Hector.** | Greek *ekhein*, 'to hold fast'. Willie, Ismael and Ángel rejected. |
 | 2026-12-17 | T-010 #11 | **Physics teacher gets one scene, one habit, the phrase.** | Protects the Arc 6 reveal. |
 | 2026-12-17 | T-010 #12 | **Father uses no first-person emotional verb before Arc 6.** | Revisable during drafting. |
 | 2026-12-17 | T-010 #13 | **Dates accepted** — father b. 1966, mother b. 1970 d. 2020, shop closed c. 1991. | Provisional per era-1-overview. |
@@ -25,7 +25,7 @@ One row per decision. The lead appends here whenever the author approves, reject
 | 2026-12-18 | T-018 | **No real religion in this world, and the framework is never named.** Its principles are followed; the Book of Contsu is not referenced, quoted or alluded to anywhere in Vector. | Reverts to the author's own standing instruction in `moral-framework.md`. The framework now lives as Eli's practice rather than as world furniture — see T-018 spec §2. |
 | 2026-12-18 | T-018 | **The framework becomes a character arc, not background.** Eli has intuition toward it, was raised in it through Emely's household traditions, and finds it fully over the course of the story. | Author: *"a point of spiritual equilibrium that Vector mostly has intuition towards, but fully finds throughout his time on the pages."* |
 | 2026-12-18 | T-010 #2 | **Closed by T-018: no real religion.** | The framework is unnamed, so there is nothing for a character to profess. |
-| 2026-12-18 | T-010 #9 | **Héctor's faith: he keeps the household practices without examining them.** The ledger is his real discipline. | Emely is the one who actually keeps them. His observance is participation, not belief. |
+| 2026-12-18 | T-010 #9 | **Hector's faith: he keeps the household practices without examining them.** The ledger is his real discipline. | Emely is the one who actually keeps them. His observance is participation, not belief. |
 | 2026-12-19 | T-020 | **Eli is born 13 March 1996 — Pisces.** Turns sixteen Tuesday 13 March 2012. | Canon allowed only four dates: the draft fixes "a Tuesday in March" and onset is 03/2012, giving 6, 13, 20 or 27 March 2012. The 27th is Aries and was rejected; the 20th is the equinox and cusp-ambiguous. |
 | 2026-12-19 | T-020 | **Q4 answered: a pillow bursts into particle fog.** Involuntary, never repeated in Era 1. | This is subatomic deconstruction — the same act that kills Shockwave in Arc 5, at a trivial scale six years early. Stage 1 for it is Arc 3, so it cannot be an ability here. |
 | 2026-12-19 | T-020 | **All other outline questions: recommendations taken.** | Surge ~1am keeping three hours; the room passes from the doorway only; he lies to his mother at the door; two-family top floor; March birthday as one unstated notebook line; Porter offstage; Cory omitted; ends in the kitchen. |

@@ -41,7 +41,7 @@ Not a practice and not performed: the orientation he arrives with, which the hou
 | Birthdays, no matter what else is happening | a confession before the candles are blown out | connectedness | yearly, every member |
 | Every morning | "Morning, Eli. What are you grateful for today?" | gratitude | daily |
 
-Full detail and rhythm in `characters/emely-reyes.md`. Héctor keeps them without examining them — his observance is participation, not belief; the ledger is his real discipline (`characters/hector-reyes.md`). The rare pebble is deliberate: the reader should see it perhaps five times across Era 1, not fifty.
+Full detail and rhythm in `characters/emely-reyes.md`. Hector keeps them without examining them — his observance is participation, not belief; the ledger is his real discipline (`characters/hector-reyes.md`). The rare pebble is deliberate: the reader should see it perhaps five times across Era 1, not fifty.
 
 ### Tier 3 — Learned across the arcs. Not at home, and not explained.
 

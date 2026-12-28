@@ -1,22 +1,30 @@
 ---
 title: "Emely Reyes"
 tags: [character, family, mother, emely]
-status: name, occupation, want, practices and death-register settled (T-010, T-018). Need, gap and arc table are carried from the T-010 proposal worksheet and are proposed, not decided. Her killer and everything about the death beyond its register are NOT canon — see "Her death".
+status: name, practices and death-register settled (T-010, T-018). **Occupation REOPENED 2026-12-28 — and her want depends on it (see below).** Need, gap and arc table are carried from the T-010 proposal worksheet and are proposed, not decided. Her killer and everything about the death beyond its register are NOT canon — see "Her death".
 ---
 
 # Emely Reyes
 
 -   **Name:** Emely, called **"Emy"** by those close to her and **"Ma"** in Eli's narration. Cuban. Born 1970, died 2020 at 50. (T-010 decisions 1, 5, 13; see `../../board/DECISIONS.md`.) The name is Emily in a form common in Cuban and Dominican families; *Emilia* is from Latin *aemulus*, "striving, rivalling" — the woman two semesters short who keeps going back. It has no religious root. Never explain the etymology on the page.
 
--   **Occupation:** Home health aide on an agency schedule, **two semesters short of the LPN licence** (T-010 decision 4). She spends her days in strangers' apartments doing the next correct thing and then the one after, with no verdicts available. That is the occupational source of her Arc 1 method (`../plot-outline/arc-01.md`: "do what's right, and take it one step at a time... She hands him strategies for carrying the weight, not a verdict about it").
+-   **Occupation: REOPENED — do not write to this, and no story may name or describe her work until it is settled.**
+    -   The "home health aide on an agency schedule, two semesters short of the LPN" formulation came from the T-010 *proposal*, and the author has flagged it as leaning on a stereotype of the Hispanic immigrant worker.
+    -   **The settled frame it has to fit:** both parents are Hispanic **American** — American-born, fluent in English though bilingual, both in full-time work, and the household is **middle class**.
+    -   **Two constraints now bind the answer.** It has to be a career with standing rather than a stopgap; and per Hector's second want (`hector-reyes.md`), **she earns more than he does**.
+    -   **This reopens her want too.** T-010 decision 4 settled her want as *finishing the licence* — but that want is an artefact of the aide/LPN framing. A different career almost certainly means a different unfinished thing. The *shape* of the want survives (one thing that is hers, incomplete, with her name on it, pursued in increments) even though its content does not, and the shape is what Arc 1 needs on the page.
 
 -   **Heritage:** Cuban. Texture, never subject — it shows in what is on the table and in which grandmother's phrasing survives, never in a scene about being Cuban and never with anyone explaining the family to the reader (T-010 decision 1). The bible is otherwise silent on her birthplace, her own family and how she came to Jersey City; do not invent these without flagging them as new.
 
--   **Role in the family:** The only person who holds both versions of Eli and loves them without contradiction (`eli-reyes.md`). Her keeping his secret from his father is an act of respect. She is also the one who **actually keeps the household practices** — Héctor participates (`hector-reyes.md`); she is the one who makes them happen.
+-   **Role in the family:** The only person who holds both versions of Eli and loves them without contradiction (`eli-reyes.md`). Her keeping his secret from his father is an act of respect. She is also the one who **actually keeps the household practices** — Hector participates (`hector-reyes.md`); she is the one who makes them happen.
 
 ## Her want — hers, not Eli's
 
--   **Want: to finish the licence.** One thing in her life that is hers, completed, with her name on the certificate — not held open for somebody else. It is the unfinished credential, and it is **not about Eli**. Settled (T-010 decision 4).
+-   **Want: one thing of her own, unfinished, pursued in increments.** Hers, not about Eli. The *shape* is settled (T-010 decision 4) and is what the page needs; **the specific credential is not**, because it came from the reopened occupation above. Write the shape — the folder in the kitchen drawer, the thing taken a step at a time, the name that will be on it — and do not name the qualification until the occupation is settled.
+
+-   **Second want (proposed): to be the kind of mother her son keeps telling things to.** Not to be obeyed and not to be needed — to remain the one he comes to. She treats Eli with an inherent respect most parents reserve for adults, and the want underneath it is that the respect be returned as candour. It is the want he violates in "Cleanup" and goes on violating for four years, and she never once forces it.
+
+-   **Why two.** Most people run two wants at once, and hers pull against each other: the thing that is only hers, and the thing that depends entirely on somebody else. Which one she is serving in a given scene is the fastest way to write her.
 
 -   **Need (proposed):** to be *known* rather than *useful* — to say out loud, to someone in her own house, that she wants something and that carrying everyone's weather is costing her.
 
@@ -28,7 +36,7 @@ status: name, occupation, want, practices and death-register settled (T-010, T-0
 
 All from `../../stories/vector/arc-05/the-name-first.md` (flagged draft; pre-standards, being rewritten — quotes are evidence of characterisation, not locked prose):
 
--   **She makes things properly:** "my mother made a cake with actual buttercream because the store kind, she said, tasted like a candle." Standards expressed through making, not through judging — the inverse of Héctor.
+-   **She makes things properly:** "my mother made a cake with actual buttercream because the store kind, she said, tasted like a candle." Standards expressed through making, not through judging — the inverse of Hector.
 
 -   **She changes a room's conditions rather than arguing in it:** "My mother put her hand flat on the table. Not on his arm. On the table, between them, like she was holding a door open that wanted badly to close." No touch (no appeasement), no speech into the conflict (no argument).
 

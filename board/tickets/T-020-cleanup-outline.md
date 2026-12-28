@@ -118,7 +118,7 @@ Nine beats. Times are the proposal's, and assume §6 Q1 resolves as recommended 
 **Purpose.** The want resolves, and resolving it costs nothing visible — which is the horror register doing its job (`writing-guide/style-guide.md`, "absence over performance"). Flat prose. No relief paragraph.
 **Conflict.** None, by design. The absence of a confrontation is the beat.
 **Changes.** He got away with it. That is now a thing he knows about the world.
-**Canon note.** Héctor need not appear, and if he speaks it is one line about something else entirely; `story-bible/characters/hector-reyes.md` — no first-person emotional verb before Arc 6.
+**Canon note.** Hector need not appear, and if he speaks it is one line about something else entirely; `story-bible/characters/hector-reyes.md` — no first-person emotional verb before Arc 6.
 **Obstacle: external (the clock), resolved.**
 
 ### B8 — 04:15–06:20. The notebook. `[CHOICE 3]`
@@ -194,7 +194,7 @@ B1 external+internal · B2 interpersonal · B3 external · B4 internal · B5 ext
 | Character | Goal | Function | Friction |
 |---|---|---|---|
 | Emely | Her own — the licence, and getting through a shift tomorrow (`story-bible/characters/emely-reyes.md`). In this scene: to find out if her son is hurt without making it worse. | **Gate and mirror.** Gate at the door; mirror in that she also manages a household by changing a room's conditions rather than arguing in it — which is precisely what he spends the night doing. | **PASS** — B2. Her goal (know he is all right) is defeated by his (not be known), and she lets it be. |
-| Héctor | To be at the yard on time; the house on his old block (`story-bible/characters/hector-reyes.md`). | **Clock, and contrast** — the road where the standard is the point. | **PASS, functionally** — he is the deadline. He has no dialogue requirement and should probably have none. |
+| Hector | To be at the yard on time; the house on his old block (`story-bible/characters/hector-reyes.md`). | **Clock, and contrast** — the road where the standard is the point. | **PASS, functionally** — he is the deadline. He has no dialogue requirement and should probably have none. |
 | Mr. Porter | Offstage. To find out who catches the wrong number. | **Contrast** to the father: "nothing is perfect." | **PARTIAL** — offstage characters cannot generate friction. Deliberate: `story-bible/characters/physics-teacher.md` caps his Arc 1 footprint at "one scene, one habit, the phrase," and that scene is not yet allocated in the slate (`board/audit/canon-audit.md` item 25). Using only the phrase here does not spend it. See §6 Q7. |
 
 ### §8 Twist planting
@@ -251,7 +251,7 @@ B1 external+internal · B2 interpersonal · B3 external · B4 internal · B5 ext
 
 **Research anchor** (`story-bible/power-system/physical-consequences-and-canon.md`, `abilities-environmental-effects.md`). Real physics or nothing: the pulse as a pressure event (ears, not a bang); glass crazed rather than shattered; taking the shelves out to reduce mass per lift and shorten the moment arm; the desk as a fulcrum; tinnitus and vestibular disorientation as the actual Stage 1 cost, which cannot be pushed through. No flavour text in a slot physics can fill.
 
-**Héctor.** `story-bible/characters/hector-reyes.md`: no first-person emotional verb before Arc 6. He is best heard, not seen — a kettle, a door, footsteps that do not stop. If he gets a line, it is about something else entirely.
+**Hector.** `story-bible/characters/hector-reyes.md`: no first-person emotional verb before Arc 6. He is best heard, not seen — a kettle, a door, footsteps that do not stop. If he gets a line, it is about something else entirely.
 
 ---
 
@@ -269,6 +269,50 @@ Stated plainly rather than invented. Each of these is either in §6 as a questio
 Nothing in this outline requires a canon change. If you take Q1's recommendation, the slate entry's "three hours" wording in `story-bible/plot-outline/era-1-overview.md` would want a one-word edit at fold-back; that is the only canon touch, and it is editorial.
 
 ---
+
+## 5b. Author's revisions, 2026-12-28 — these override the beats above
+
+The author rewrote the central beat and corrected three things. **Where this section and the beat sheet disagree, this section wins.**
+
+### The door beat — his version
+
+> *"The mom hears something loud and comes to check that her son didn't fall on his head. Eli makes a wreck but doesn't even fully understand what or why he's hiding yet. He hears his mom coming, sprints to close the door, and sort of freezes in what's left of his mess. 'Is everything okay?' is all his mom asks. So a white lie when he says yes. However, Eli knows one of his parents might see in the morning, and he'd rather know what is going on exactly before having to explain it — potentially dealing with panic from his mom and judgement from his dad."*
+
+Three things this changes, all improvements:
+
+1. **She is woken by the noise, not already awake.** This removes the outline's dependency on her shift pattern entirely — which matters now that her occupation is reopened. She is asleep down the hall, something crashes, she checks.
+2. **The lie is small and the motive is not shame.** He has not worked out that he is concealing a *power*; he does not have the concept. He wants to know what happened before anyone makes him explain it. The specific thing he is avoiding is **panic from his mother and judgement from his father** — which is characterisation of both parents in one clause, from the boy's side.
+3. **"Is everything okay?" is all she asks.** She does not come in. She does not push. That restraint is her, and it is also the practice she will not get back.
+
+**How this reconciles with the slate.** `era-1-overview.md` says *"his first instinct isn't wonder, it's evidence management."* Both are true at different layers, and the retrospective voice is what holds them: **the instinct** is concealment (slate), **the reason the boy would give** is wanting to understand first (the author's note), and **the shame** is what the narrator sees in hindsight that the sixteen-year-old never named. Three layers, and only the first two are available to him on the night. This is also the fix for the "too self-aware at sixteen" flag on the existing draft.
+
+### The third pressure
+
+> *"So he has to quietly clean, study, and somehow get enough sleep to be a successful teenager the next morning."*
+
+School is the third clock, and it is the father's perfectionism showing up as the boy's own. The night is not just cleaning before the alarm — it is cleaning, and the problem set, and arriving at school able to function. He will fail at one of the three. Which one he sacrifices is characterisation.
+
+### The central question — answered
+
+> *"Can he put the room back before the alarm — and does he do it alone?"* → **"Yes he can and he does it alone."**
+
+Which means the "need" — letting one person carry it — is **refused**, and refused successfully. The cost is that it works. He learns on this night that he can do this by himself, and that lesson holds for four years.
+
+### What he is actually learning — redirect, not grasp
+
+> *"Knowledge allows for redirecting sometimes instead of grasping. In martial arts, sometimes you go with an attack and redirect it in a beneficial direction instead of trying to block it head on. This metaphor is essentially what Eli is learning."*
+
+This is the story's thesis and it is already the arc's. `plot-outline/arc-01.md` has his lifelong tactical philosophy as **"change the conditions, not the opponent."** Redirect over block is the same idea in the body rather than the head, and Arc 1 is where he first meets it — not as a principle, as a thing that worked once when nothing else did.
+
+**For the drafter:** the half-second where he tries to *grasp* is the failure. Anything that goes right that night goes right because he stopped opposing something and went with it instead — a falling shelf guided rather than caught, weight taken the way it already wanted to go. He does not notice he has done it. The narration might.
+
+### The pillow — feathers, not fog
+
+> *"This is justified but doesn't need to be total particle fog. It could be an exploded down feather pillow where the feathers go everywhere giving the same imagery as a particle fogged human."*
+
+**Taken, and it is cleaner than my version.** The pillow bursts from ordinary force — seams blown, down everywhere, a room full of drifting white that will not settle for twenty minutes and cannot be bagged. No subatomic anything, which means **no collision with `arc-by-arc-power-progression.md`**, where deconstruction is a Stage 1 ability in Arc 3. He does not get a power six years early; he bursts a pillow.
+
+The foreshadow survives intact and arguably improves, because it is now **pure image**. A reader who reaches the Arc 5 killing and its particle fog recognises the picture without ever having been told the two are related — and they are not, mechanically. That is a rhyme rather than a plant, and rhymes do not have to be paid off.
 
 ## 6. Open questions
 
@@ -314,7 +358,7 @@ That lands directly on Q2's recommendation: a room that passes from the doorway 
 
 **Q5 — Where do they live?**
 (a) The rented top floor of a two-family on a street of two-families. (b) An apartment in a walk-up. (c) Leave unspecified.
-**Recommend (a)** — it gives the thud somewhere to land, puts a can in an alley for the trash run, and quietly stands Héctor's want next door to him every day without one line about it. (c) is not available; the draft has to know.
+**Recommend (a)** — it gives the thud somewhere to land, puts a can in an alley for the trash run, and quietly stands Hector's want next door to him every day without one line about it. (c) is not available; the draft has to know.
 
 **Q6 — Does the March birthday appear?**
 (a) Not at all. (b) One line only: the notebook's first entry is a date in March, his hands warm at the table, no tremor mentioned, no connection drawn.

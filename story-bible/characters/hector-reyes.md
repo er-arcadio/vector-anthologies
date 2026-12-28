@@ -1,16 +1,17 @@
 ---
-title: "Héctor Reyes"
+title: "Hector Reyes"
 tags: [character, family, father, hector]
 status: name, job, want, dates and drafting rule settled (T-010). Need, gap and arc are carried from the T-010 proposal worksheet and are proposed. The first-person drafting rule is revisable if it fights a line on the page.
 ---
 
-# Héctor Reyes
+# Hector Reyes
 
--   **Name:** Héctor. Dominican. Born **1966** (46 at the sixteenth-birthday dinner in 2012; 54 in Arc 7). Greek *Hektōr*, from *ekhein*, "to hold fast" — glossed "holder," "anchor," "one who holds the line." It matters for his want: a man who needs one thing held onto, with his name on it. It is an entirely ordinary name for a Dominican man of his year; never remark on it on the page. (T-010 decision 8; `../../board/tickets/T-010-decisions.md`.)
+-   **Name:** Hector. Dominican. Born **1966** (46 at the sixteenth-birthday dinner in 2012; 54 in Arc 7). Greek *Hektōr*, from *ekhein*, "to hold fast" — glossed "holder," "anchor," "one who holds the line." It matters for his want: a man who needs one thing held onto, with his name on it. It is an entirely ordinary name for a Dominican man of his year; never remark on it on the page. (T-010 decision 8; `../../board/tickets/T-010-decisions.md`.)
 
 -   **Heritage:** Dominican. Texture, never subject — nobody explains the family to the reader (T-010 decision 1). `Reyes` carries it without comment.
 
--   **Work:** PATH / NJ Transit **track-and-signal maintenance**. Union. **Day tour by seniority**, so family dinners are normal and the household's silences come from a 5am alarm, not an absence. He maintains infrastructure nobody notices unless it fails. (T-010 decision 6.)
+-   **Work: a supervisor, not a hands-on worker.** Track-and-signal at PATH / NJ Transit, but running a crew rather than being on one — day tour by seniority, salaried, union-adjacent management. The household is **middle class**, not scraping. He came up through the craft and now assigns the work, which is its own small grief: he knows the job better than anyone he supervises and no longer does it.
+    -   What this preserves: the PATH joke in the existing draft still lands, and so does the Arc 1 plant — the tremor gets blamed on old infrastructure, and the one man professionally placed to half-notice makes a joke instead. A supervisor is *more* plausible as the man who would know and choose not to look closely, not less.
 
 -   **Family history:** His own father's shop — he worked it "four to close" from his teens. The shop **closed c. 1991**, when he was in his mid-twenties; the building is now something else. He did not inherit it and could not have saved it, which is exactly why he tells stories about it at dinner. (T-010 decision 13; dates provisional per `../plot-outline/era-1-overview.md`.)
 
@@ -18,7 +19,7 @@ status: name, job, want, dates and drafting rule settled (T-010). Need, gap and 
 
 ## DRAFTING RULE — read before writing him
 
-> **Héctor uses no first-person emotional verb before Arc 6.** No "I'm proud," no "I was worried," no "I love," no "I'm sorry," no "I'm afraid." He may say "I" about actions and facts. He never says it about a feeling.
+> **Hector uses no first-person emotional verb before Arc 6.** No "I'm proud," no "I was worried," no "I love," no "I'm sorry," no "I'm afraid." He may say "I" about actions and facts. He never says it about a feeling.
 
 -   **Why:** derived from how he already speaks in `../../stories/vector/arc-05/the-name-first.md`, not invented. His four moves there: (1) addresses the object, not the person — "He wasn't looking at me when he said it. He was looking at the candles"; (2) answers the sentence, not the meaning — "'I'm letting him have the cake,' my father said. 'I'm having some too.'"; (3) substitutes a comparison for a verdict — "'Sixteen. You know what I was doing at sixteen? Working. Every day after school, my father's shop, four to close.'"; (4) routes warmth through his own dead father — "by the second one he was telling a story about his own father's shop that had nothing to do with me at all."
 -   **What he never does:** insult, raise his voice, or withhold food or money. "He had two pieces, actually." What he withholds is exclusively the first person. The story must not be coy about the fact that he provides.
@@ -66,6 +67,16 @@ In the existing draft: "My father made a joke about the PATH train finally doing
 -   `eli-reyes.md` — "His father" paragraph; the displacement reading supersedes "catalogued."
 -   `../moral-framework.md` — why his observance is participation.
 -   `../../board/tickets/T-010-decisions.md`, `T-010-proposal.md` §2 — sources.
+
+## His second want — the one he would never say
+
+-   **Want (proposed): to be the one this household runs on.** Not control, and not respect he could name if asked — the quiet conviction that a man's house should rest on him. **Emely earns more than he does.** He has never once mentioned it. He is not sure she knows he knows, and he would rather it stayed that way.
+
+-   **How it shows.** Never as a complaint. It shows as insisting on paying for things that don't need paying for, as a particular silence when her work comes up at a table with other people at it, and as the energy he puts into the two-family house — which would be the one thing that is *his* contribution and not hers.
+
+-   **The release.** When Emely dies he understands, quickly and completely, how small it was. Not a scene of realisation — nobody says any of this out loud, then or ever. It simply stops being a thing he does, and a reader paying attention notices that the insisting is gone.
+
+-   **Why this want is the better one.** It explains the two-family house without making him only a saver, and it gives his withholding a second cause: a man keeping one thing back does not open the others either. It also means the thing he was quietly aggrieved about for twenty years was his wife being good at her work.
 
 ## A note on the alarm
 

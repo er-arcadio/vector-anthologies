@@ -21,6 +21,16 @@ Prose first, always. Novel/short-story form takes priority over any illustrated 
 
 Every story in `stories/` declares which kind it is in its frontmatter (`story_type`, see `../stories/CLAUDE.md`). Move between the two freely, piece by piece — but **arc-advancing stories are the default and should outnumber single-beat pieces.**
 
+**Word-count bands (binding).**
+
+| Band | Status |
+|---|---|
+| 3,000–5,000 | **Target.** Where an `arc-advancing` story should land. |
+| 1,500–3,000 or 5,000–7,500 | **Warning.** Allowed, but flag it in the eval and say why the story needed the room. |
+| under 1,500 or over 7,500 | **Not allowed** for `arc-advancing`. Restructure or reclassify. |
+
+A `single-beat` piece is exempt from the floor — see below.
+
 **Arc-advancing story — target 3,000–5,000 words.** The main form. Carries a protagonist from a real point A to a real point B with a want and an obstacle, and moves the arc it sits in. The range is wide on purpose: long enough for genuine scene-level development, short enough to draft, finish, and evaluate in a sitting or two. Room in that range goes toward earning the emotional turn — a scene that needs to breathe, a beat that needs setup — never toward padding to clear the floor. Running past 5,000 isn't wrong; flag it and decide deliberately whether it's a short story stretching or the start of something arc-length.
 
 **Single-beat piece — no floor, typically 800–1,500 words.** A deliberately small form for beats whose whole power is compression, where added length would actively destroy them. Several beats in `story-bible/plot-outline/era-1-overview.md` are designed this way on purpose — Theo's death handled in two sentences with no mourning scene, the diner scene where nothing happens, the arc where Vinny simply doesn't appear. A single-beat piece still needs a reason to exist and an effect it's going for; what it doesn't need is an A-to-B journey or a word count. Choosing this form is a real choice, not a shortfall, and doesn't require a defense — but choosing it *because the draft ran short* does. If a piece was conceived as arc-advancing and landed at 1,600 words, that's a flag, not a reclassification.

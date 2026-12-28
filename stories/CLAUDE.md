@@ -53,7 +53,7 @@ Resolution and its cost:
 
 Two forms, and every story declares one (full definitions in `../writing-guide/style-guide.md` → Length):
 
-- **`arc-advancing`** — the default. Targets 3,000–5,000 words, needs a real A-to-B with a want and an obstacle, moves the arc it sits in. **These should outnumber single-beat pieces.**
+- **`arc-advancing`** — the default. Targets 3,000–5,000 words (1,500–3,000 or 5,000–7,500 is a **warning** to be flagged in the eval; **under 1,500 or over 7,500 is not allowed** — restructure or reclassify), needs a real A-to-B with a want and an obstacle, moves the arc it sits in. **These should outnumber single-beat pieces.**
 - **`single-beat`** — no floor, typically 800–1,500 words. For beats whose power is compression and which longer treatment would ruin (Theo's death in two sentences, the diner scene, the arc where Vinny simply doesn't appear). Exempt from the A-to-B requirement, and exempt from the word floor, by definition.
 
 Switch between them freely from piece to piece. The one thing not to do is reclassify a piece as `single-beat` *after* an arc-advancing draft came in short — that's a flag, not a category change.
