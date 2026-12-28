@@ -3,14 +3,14 @@ id: T-020
 title: Bring Arc 1 "Cleanup" to a drafting-ready outline
 story: US-004
 epic: Drafting readiness
-status: awaiting_author
-assignee: development-editor
+status: in_review
+assignee: drafting-author
 priority: high
 gate: G3
 blocked_by:
 estimate: M
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-28
 ---
 
 # PROPOSAL — not an approved outline
@@ -388,13 +388,15 @@ That lands directly on Q2's recommendation: a room that passes from the doorway 
 - [x] Run against `writing-guide/outline-checklist.md` item by item, with fails stated
 - [x] Craft notes, including what must not appear and where the tension lives
 - [x] Canon gaps flagged rather than invented
-- [ ] **Author decides §6 (especially Q1, Q2, Q3), or redirects the whole thing**
-- [ ] G3: author confirms the outline is ready to draft
-- [ ] Only then: hand to `drafting-author`
+- [x] **Author decides §6 (especially Q1, Q2, Q3), or redirects the whole thing**
+- [x] G3: author confirms the outline is ready to draft
+- [x] Only then: hand to `drafting-author`
 
 ## Work log
+- 2026-12-28 drafting-author: first draft filed at `stories/vector/arc-01/cleanup.md`, 4,753 words. Withheld from the site (`publish: false`) until the author approves it.
+- 2026-12-28 lead-editor: read in full; board of advisors convened.
 - 2026-12-18 development-editor: proposal written. Inputs read: `writing-guide/outline-checklist.md`, `character-journey-worksheet.md`, `style-guide.md`, `story-laws.md`, `stories/CLAUDE.md`, `story-bible/plot-outline/era-1-overview.md` and `arc-01.md`, `characters/eli-reyes.md`, `eli-reyes-journey-worksheet.md`, `emely-reyes.md`, `hector-reyes.md`, `physics-teacher.md`, `eli-character-arc.md`, `moral-framework.md`, `01-world.md`, the whole of `power-system/`, `foreshadowing-map.md`, `plot-twist-inventory.md`, `board/tickets/T-010-decisions.md`, `T-010-proposal.md`, `T-018-decisions.md`, `T-018-spec.md`, `board/audit/readiness-audit.md`, `canon-audit.md`, and `stories/vector/arc-05/the-name-first.md` as a voice reference only.
 - 2026-12-18 development-editor: three findings worth the lead's attention. (1) The slate's clock contradicts `hector-reyes.md`'s 4am alarm — Q1. (2) `writing-guide/CLAUDE.md` states the length target as 1,500–4,000 where `style-guide.md` and `stories/CLAUDE.md` say 3,000–5,000; one of them is wrong. (3) Canon audit G3 ("Eli tells his mother" has no slate slot) sits directly behind this story; this outline deliberately does not close it.
 
 ## Decision log
-- (empty — awaiting author on §6)
+- 2026-12-28 author: PR #8 merged, "let's see that draft." G3 passed. Section 5b overrides the beat sheet; the pillow is feathers, not particle fog.

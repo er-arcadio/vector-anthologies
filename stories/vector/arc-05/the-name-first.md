@@ -23,7 +23,7 @@ That's the picture. Before I tell you what put it there, I want to tell you abou
 
 *
 
-I turned sixteen on a Tuesday in March, and my mother made a cake with actual buttercream because the store kind, she said, tasted like a candle. We ate at the kitchen table with the good plates, the ones with the gold rim that only came out for birthdays and the week after his grandfather died. My father sat at the head of the table the way he always did, like the chair had been assigned to him by a committee, and he watched me blow out sixteen candles and said, "Sixteen. You know what I was doing at sixteen? Working. Every day after school, my father's shop, four to close." He wasn't looking at me when he said it. He was looking at the candles, at the smoke still coming off them, like the smoke was the actual subject and I was incidental to it.
+I turned sixteen on a Tuesday in March, and my mother made a cake with actual buttercream because the store kind, she said, tasted like a candle. We ate at the kitchen table with the good plates, the ones with the gold rim that only came out for birthdays and the week after my grandfather died. My father sat at the head of the table the way he always did, like the chair had been assigned to him by a committee, and he watched me blow out sixteen candles and said, "Sixteen. You know what I was doing at sixteen? Working. Every day after school, my father's shop, four to close." He wasn't looking at me when he said it. He was looking at the candles, at the smoke still coming off them, like the smoke was the actual subject and I was incidental to it.
 
 My mother put her hand flat on the table. Not on his arm. On the table, between them, like she was holding a door open that wanted badly to close.
 

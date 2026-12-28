@@ -80,4 +80,4 @@ In the existing draft: "My father made a joke about the PATH train finally doing
 
 ## A note on the alarm
 
-The 5am alarm is proposed texture from `../../board/tickets/T-010-proposal.md`, not a settled decision. It is set at 5am rather than 4am so it does not contradict the author's own slate: `../plot-outline/era-1-overview.md` has "Cleanup" begin with a 2am surge and three hours of work before his parents wake. If the alarm hour ever needs to move, the slate is canon and this line yields to it.
+His alarm goes at **4am**. The author settled the "Cleanup" clock on 2026-12-19: the surge is at about 1am and the work takes three hours (T-020 Q1, option b). An interim edit had moved the alarm to 5am, which left four hours; that is reversed here.
