@@ -35,7 +35,7 @@ Becomes:
 
 > *"...the good plates, the ones with the gold rim that only came out for birthdays and **the week after his grandfather died**."*
 
-Not just a religion fix — it's now **one of Emely's practices on the page** (see decision 7, practice 5). A loss gets a week, and then it isn't marked again. Nobody explains it; the reader just sees the plates come out.
+**Not one of the six practices** — the good plates coming out to mark a loss is a family habit, not a practice, and nothing defines it as one. It simply reads as the kind of thing this household does, which is the point. Nobody explains it; the reader just sees the plates come out.
 
 **Author's call: "sounds good to me."** Settled.
 

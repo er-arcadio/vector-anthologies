@@ -8,6 +8,8 @@ status: proposal — awaiting author decision. Nothing here is canon.
 scope: Eli's mother, Eli's father, the physics teacher, family heritage
 ---
 
+> **Superseded in part, 2026-12-18.** The worksheets below assume a Puerto Rican father and a Dominican mother. **Settled decision 1 is a Dominican father and a Cuban mother** (`T-010-decisions.md`). Where the two disagree, the decisions file wins; the birthplace and arrival-age details here were not carried into canon, and the bible is silent on both parents' origins beyond nationality.
+
 # T-010 Proposal — Name and Characterise the Family
 
 Everything below is a **proposal**. No existing file was modified. Where the bible says nothing, this document says "the bible is silent on this" rather than filling it in quietly.
@@ -27,7 +29,7 @@ Recommendations marked **[REC]**. Load-bearing decisions (they change what gets 
 | 5 | **Mother's name** | Altagracia "Tati"; Nilda; Carmen; Yolanda "Yoli"; Milagros "Mila"; Luz | **Altagracia, called Tati [REC]** if the mother is Dominican (decision 1a/1c). **Nilda** if both parents are Puerto Rican. Avoid Milagros/Mila — too close to Maya/Marisol/Marcus. |
 | 6 ★ | **Father's job** | (a) PATH / NJ Transit track-and-signal maintenance, union, day tour by seniority; (b) building superintendent; (c) took over the grandfather's shop and lost it; (d) corrections officer | **(a) [REC]** — the only option already supported by text on the page (his PATH joke), gives him a literal ledger (seniority, pension), explains the household's silences, and quietly plants "chose not to look too closely" in Arc 1. |
 | 7 ★ | **Father's want of his own** | (a) the two-family house on the block he grew up on — ten years of saving, prices moving away from him; (b) thirty years in for the full pension; (c) the shop's name back on an awning | **(a) [REC]** — exists when Eli isn't in the room, class- and period-true for Jersey City 2012–2020, and collapses exactly right in Arc 6. |
-| 8 | **Father's name** | Héctor; Rafael "Rafa/Ralph"; Ismael "Izzy"; Wilfredo "Willie"; Luis | **Héctor [REC]**. Do **not** use Ángel — the angel/devil coding of Vector makes it a loud accident. |
+| 8 | **Father's name** | Hector; Rafael "Rafa/Ralph"; Ismael "Izzy"; Wilfredo "Willie"; Luis | **Hector [REC]**. Do **not** use Ángel — the angel/devil coding of Vector makes it a loud accident. |
 | 9 | **Father's faith** | (a) lapsed but enrolled Catholic; the ledger is his real religion; (b) observant; (c) not religious — his wife is | **(a) [REC]** — matches the draft exactly ("the one time the parish priest visited"). Keep the "Vector is the devil" reading in a neighbour's mouth, never his: his objection to Vector must stay secular. |
 | 10 | **Physics teacher's name** | Mr. Ostrowski "Mr. O"; Mr. Halloran; Mr. Lindquist; Mr. Devlin | **Mr. Ostrowski, "Mr. O" [REC]** — maximally Hudson County, gives a warm student nickname, and "Ostrowski, A." reads like a real line on a 2007 facility log. |
 | 11 | **Physics teacher's Arc 1 footprint** | (a) one scene, one habit, the phrase, nothing else; (b) keep him out of Arc 1 and move the "nothing is perfect" plant to Arc 2 | **(a) [REC]** — the foreshadowing map plants the phrase in Arc 1 and the draft already treats it as internalised, so the plant has to exist. Build nothing else. |
@@ -253,7 +255,7 @@ What that one line already implies: a priest visiting a home at all means the fa
 
 Assumes decisions 1a, 7a, 6a, 8, 9a.
 
-**Character:** Eli's father — proposed **Héctor Reyes**. Born 1966, Jersey City, to Puerto Rican parents who came in the early sixties. Worked his father's shop four-to-close from fourteen; the shop closed in 1991. Track-and-signal maintenance, PATH, union, twenty-two years in as of Arc 1, day tour by seniority. 46 at the birthday dinner; 54 in Arc 7.
+**Character:** Eli's father — proposed **Hector Reyes**. Born 1966, Jersey City, to Puerto Rican parents who came in the early sixties. Worked his father's shop four-to-close from fourteen; the shop closed in 1991. Track-and-signal maintenance, PATH, union, twenty-two years in as of Arc 1, day tour by seniority. 46 at the birthday dinner; 54 in Arc 7.
 
 - **Want:** To have been worth the hours — a thing with his name on it that he can point at. Concretely, the two-family on his old block.
 - **Need:** To accept that worth is not a ledger and cannot be settled; to give something without it being an entry that earns a return. Operationally: to say one true thing in the first person about himself.
@@ -299,7 +301,7 @@ Born c. 1966, Puerto Rican, Jersey City, a shop-floor childhood. His name has to
 
 | Name | What it signals | Next to "Eli" | Verdict |
 |---|---|---|---|
-| **Héctor** | Extremely period- and place-true. Hard consonants, blunt, no softness. "Héctor Reyes" reads like a real man on a seniority list. Carries a faint Iliad resonance — a dutiful man defending a city, who dies doing his job — that is available and never has to be mentioned. | Excellent. Two syllables, hard H/K against Eli's softness, no vowel collision. | **[REC]** |
+| **Hector** | Extremely period- and place-true. Hard consonants, blunt, no softness. "Hector Reyes" reads like a real man on a seniority list. Carries a faint Iliad resonance — a dutiful man defending a city, who dies doing his job — that is available and never has to be mentioned. | Excellent. Two syllables, hard H/K against Eli's softness, no vowel collision. | **[REC]** |
 | **Rafael** (Rafa at home, "Ralph" at work) | PR-true, exactly that generation, and the work nickname gives you the code-switch Renata Ocampo asked for in a single word. | Strong contrast. | Runner-up, and the better choice if you want code-switching visible cheaply. Minor risk: "Rafael Reyes" alliterates, which is realistic but can read as designed. |
 | **Ismael** (Izzy) | Slightly less common, warm, biblical without being loud; natural nickname. | Good. | Solid. |
 | **Wilfredo** (Willie, Freddy) | Hyper-specifically Puerto Rican of that generation, almost unused in fiction, with the Anglicised shop-floor nickname built in. Very real. | Fine. | Strong on specificity; may read as comic to readers without the ear. |

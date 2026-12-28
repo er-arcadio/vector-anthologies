@@ -7,7 +7,7 @@ tags: [open-questions, todo]
 
 **Decisions Still Needed**
 
--   **Physics teacher's name:** TBD. Write a scene --- the name will arrive in the dialogue.
+-   ~~**Physics teacher's name:** TBD. Write a scene --- the name will arrive in the dialogue.~~ **Settled 2026-12-18: Mr. Porter** (T-010 decision 10). A porter is a doorkeeper, and he is the researcher who props the door open in `plot-outline/arc-00.md`. See `characters/physics-teacher.md`.
 
 -   **Mother's first name:** Not yet established. Should feel warm and specific.
 

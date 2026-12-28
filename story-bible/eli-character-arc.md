@@ -52,6 +52,18 @@ related: [characters/eli-reyes]
 
 -   **Defining moment:** Vinny disappearing mid-fight. Score unresolved. Standing in the aftermath --- not reaching for control, not filing it away. Just present. Letting it be unfinished.
 
+**The practices thread (T-018 spec §5b)** — runs under the phases above; does not replace them. The framework is never named or explained (see `moral-framework.md`); only Eli's relationship to the practices changes, shown through whether and how he performs them.
+
+| Where | What the reader sees |
+|---|---|
+| **Arcs 1–5** | He performs the four household routines because Emely makes him (`characters/emely-reyes.md`). Mechanical, unexplained, read as family quirks. The pebble appears perhaps twice. Birthdays recur with their confession. |
+| **Arc 6, her death** | The routines stop, or he does them alone and wrongly. First time the reader understands they were ever hers. |
+| **Arc 6, Colombia** | Still arrives from strangers. Gratitude is tested where there is nothing to be grateful for. Iris does something structurally similar for different reasons — a principle where he had only seen a habit. |
+| **Arc 6, Porter** | Trace deepens from a child's recount into an adult's honest accounting, in the man who has been doing it since the day he propped a door (`characters/physics-teacher.md`). |
+| **Arc 7** | Tested against Vinny — what you put out returns, set against a man who put out almost nothing, was given everything, and lost it anyway. The practice does not obviously survive the comparison. |
+| **Arc 8** | No scaffolding, no mother, no retreat. Nurture arrives last, and only because other people need him. |
+| **Arc 9** | He does one of them for, or with, someone else. Equilibrium found rather than inherited. Never stated. |
+
 **Containment → Justification → Fracture → Dissolution → Integration**
 
 *Hide it → Explain it → Break under it → Lose it → Become it*

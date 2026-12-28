@@ -20,7 +20,7 @@ Two earlier assumptions are now wrong and are withdrawn:
 - **No name enters the prose.** The vocabulary proposed in the first version of this spec is void.
 - **The framework is not world furniture.** It is not an institution, a tradition with adherents, or a thing anyone belongs to. There is no clergy because there is nothing to be clergy of.
 
-What remains is smaller and better defined: **three principles, five household practices, and one character arc.**
+What remains is smaller and better defined: **three principles, six practices distributed across three tiers, and one character arc.**
 
 The principles are already written in `moral-framework.md` and need nothing from the Book of Contsu:
 
@@ -163,13 +163,13 @@ Three files code Vector as angelic and Vinny as devilish. In a world with no rel
 
 | File | Change |
 |---|---|
-| `story-bible/moral-framework.md` | Substantial rewrite. Name withheld permanently; the three principles kept; the five practices added; refocused from world ambience onto Eli's practice; §6's refined Era 1 rule; the Arc 8 payoff in §3. |
+| `story-bible/moral-framework.md` | Substantial rewrite. Name withheld permanently; the three principles kept; the six practices distributed across three tiers; refocused from world ambience onto Eli's practice; §6's refined Era 1 rule; the Arc 8 payoff in §3. |
 | `story-bible/characters/emely-reyes.md` *(new)* | The practices are hers. They belong in her file as much as the framework's. |
 | `story-bible/eli-character-arc.md` | The §5 spine added as a thread running under the existing phases. |
 | `story-bible/characters/eli-reyes.md` | §7's debt reframe replaces the religious-objector paragraph. |
 | `story-bible/suit-evolution.md` | §8's reader-only coding rule. |
 | `story-bible/characters/héctor-reyes.md` *(new, from T-010)* | He keeps the practices without examining them; the ledger is his real discipline. Emely is the one who actually keeps them. |
-| `stories/vector/arc-05/the-name-first.md` | The one line — now practice 5 on the page. |
+| `stories/vector/arc-05/the-name-first.md` | The one line. Not a practice — the good plates marking a loss is a family habit, not one of the six. |
 | `writing-guide/style-guide.md` | Two lines: no real religion anywhere; no character names angels, devils or gods. |
 | `plot-outline/arc-08.md` | A note pointing at §3. |
 | `CLAUDE.md` | One line under "Before writing any prose." |

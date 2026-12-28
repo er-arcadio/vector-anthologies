@@ -6,6 +6,7 @@ related: [eli-character-arc, eli-reyes-journey-worksheet]
 
 # Eli Reyes — Vector
 
+-   **Born 13 March 1996** (Pisces). Turns sixteen on **Tuesday 13 March 2012** — the date the existing draft fixes as *"a Tuesday in March"*, and the month `../power-system/onset-timeline.md` gives for his onset (03/2012). The tremor at the birthday table and the arrival of the power are the same event.
 -   **Age:** 16 through 27+. Looks 2-3 years younger from Arc 6 onward due to body control slowing aging.
 
 -   **Appearance:** Dark-skinned Latino-American. Jersey City, NJ. Visibly more muscular and physically confident from Arc 3 onward.
@@ -22,7 +23,13 @@ related: [eli-character-arc, eli-reyes-journey-worksheet]
 
 -   **Hero name:** "Vector" --- from his own physics notes. A vector has both magnitude and direction: force with purpose. Begins circulating publicly in Arc 2.
 
--   **How the world reads him — the angel/devil split:** Visually and thematically, Vector is coded like an angel or a god walking among people — see `../suit-evolution.md` for the palette (white/tan/gold, deliberately humble and thrifted-looking rather than pristine). Vinny is his opposite number: black with hints of red, invincible-reading via his healing, coded as a devil or fallen angel (see `vinny-black.md`). Some religious and religious-adjacent people in-world take this literally and read Vector as the devil, a monster, a vigilante with no right to judge anyone — a real, standing public perception, not a one-off insult. He never kills an unpowered person over this, whatever they believe or say about him: they aren't doing anything a body count or a court could point to, and killing someone for what they believe about him would only prove them right (see `../../writing-guide/story-laws.md`).
+-   **Heritage:** Dominican father (`hector-reyes.md`), Cuban mother (`emely-reyes.md`). **Texture, never subject** (T-010 decision 1): no scene is about it, nobody explains the family to the reader, and it shows only in what is on the table and which grandmother's phrasing survives. `Reyes` carries the Dominican side without comment. Only child (settled permanently).
+
+-   **The angel/devil split — reader-only coding:** Visually and thematically, Vector is coded like an angel or a god walking among people — see `../suit-evolution.md` for the palette (white/tan/gold, deliberately humble and thrifted-looking rather than pristine). Vinny is his opposite number: black with hints of red, coded as a devil or fallen angel (see `vinny-black.md`). This coding is the reader's, never the world's: no character in Era 1 uses those words (see `../suit-evolution.md`).
+
+-   **How the world reads him — the debt.** There are people who look at a man intervening at this scale and see someone accumulating a debt he cannot see, interfering in a chain of consequence that was never his to touch. The objection is not that he is evil. It is that he is **owed** — that nothing taken out of the order of things is ever actually free, and that a man who stops a building from falling has not cancelled anything, only moved it. A real, standing public perception, not a one-off insult, and never argued on the page in Era 1. He never kills an unpowered person over it, whatever they say about him: they aren't doing anything a body count or a court could point to, and killing someone for what they believe about him would only prove them right (see `../../writing-guide/story-laws.md`). It is unanswerable where "vigilante with no right to judge" is answered by pointing at the people he saved; it is fused to the playing-god ceiling; and it rhymes with the household's pebble practice (`emely-reyes.md`) — the people who distrust him and the mother who raised him believe the same thing. No framework is invoked by anyone who holds it.
+
+-   **The practices and his arc through them:** Eli was raised inside four household routines his mother kept, learns the rest across the arcs (Porter, Colombia, Arc 8), and finds equilibrium he mostly had intuition toward from the start. Never named, explained or defended on the page; only his relationship to the practices changes. See `../moral-framework.md` and the practices thread in `../eli-character-arc.md`.
 
 **Eli's Romantic Arc**
 
@@ -36,8 +43,19 @@ related: [eli-character-arc, eli-reyes-journey-worksheet]
 
 **Eli's Personal World**
 
--   **His mother:** Knows he is Vector --- he told her, asked her not to tell his father. The only person who holds both versions of him simultaneously and loves them without contradiction. Her keeping his secret is an act of respect that says everything about who she is. Name TBD --- should feel warm and specific.
+-   **His mother:** Knows he is Vector --- he told her, asked her not to tell his father. The only person who holds both versions of him simultaneously and loves them without contradiction. Her keeping his secret is an act of respect that says everything about who she is. Named **Emely** ("Ma") --- see `emely-reyes.md`.
 
--   **His father:** Does not know until Arc 6. The dinner table scene in Arc 5 --- delivering his verdict on Vector's killing without knowing --- is the tragic irony peak. **Arc 6:** Finds out everything simultaneously, including that his wife knew. **The admission:** He admits he suspected --- not that he knew, that he wondered and chose not to look too closely. A man who catalogued his son's inadequacies noticed the changes: the sudden confidence, the deepened absence, the gap between performance and person. Chose not to examine them. His failure is avoidance dressed as standards. **His arc:** Denial → grief cracking the armor → slow painful work of seeing his son clearly → something approaching honest connection in Arc 7 that isn't repair but is real.
+-   **His father:** Named **Hector** --- see `hector-reyes.md` (his cataloguing of Eli below is displacement, not dislike). Does not know until Arc 6. The dinner table scene in Arc 5 --- delivering his verdict on Vector's killing without knowing --- is the tragic irony peak. **Arc 6:** Finds out everything simultaneously, including that his wife knew. **The admission:** He admits he suspected --- not that he knew, that he wondered and chose not to look too closely. A man who catalogued his son's inadequacies noticed the changes: the sudden confidence, the deepened absence, the gap between performance and person. Chose not to examine them. His failure is avoidance dressed as standards. **His arc:** Denial → grief cracking the armor → slow painful work of seeing his son clearly → something approaching honest connection in Arc 7 that isn't repair but is real.
 
 -   **His friends:** Real but surface-level. They accept the Irish goodbye as just how Eli is. Nobody suspects anything. Arc 6 identity reveal forces them to reconcile their version of him with what they've seen on the news.
+
+## On the Pisces reading
+
+Not astrology in the world — no character casts a chart and nothing in the story turns on it. It is a note for the drafter, because the sign happens to describe the character and can quietly inform how he is written.
+
+-   **The last sign, and the last to arrive.** Pisces closes the zodiac; Eli's onset is the longest latency in `../power-system/onset-timeline.md` (~4.5 years) and lands nearly last. The boy born on the final days of the final sign is the last of the twelve to manifest.
+-   **Dissolution of boundary.** Pisces is the sign of the self dissolving into the whole. His power is *subatomic control of external matter* — the literal erasure of the line between his will and the world — and the playing-god ceiling is the question of where he stops and everything else begins. His ethics and his physics are the same thing (`../power-system/physical-consequences-and-canon.md`), which is a Piscean problem stated in physics.
+-   **The two fish, swimming opposite.** A man who could reshape reality and spends nine arcs choosing not to. The glyph is the character.
+-   **Compassion through connectedness** is Pisces' core and is also the third principle of the household framework (`../moral-framework.md`). He was raised inside the thing his sign is named for.
+-   **The shadow fits too:** escapism and martyrdom. Era 2's purposelessness and the self-sacrifice of being Vector at scale are both the Pisces shadow, not the Pisces virtue.
+-   **Why not Aries.** The only other candidate (Tuesday 27 March) would make him the initiator, the first to act, the one who charges. Arc 1 is *"the arc where he says no first."* An Aries Eli fights Brick in week one and there is no story.

@@ -4,8 +4,16 @@ tags: [story, arc-5, eli-reyes, shockwave]
 story_type: arc-advancing
 canon_status: draft
 eval_status: flagged
+publish: false
 date: 2026-09-27
 ---
+
+<!-- Withheld from the public site 2026-12-18 (T-012). Kept as reference for
+     the rewrite, not as a draft to patch: the board found the killing has no
+     decision in it, and four settled decisions since (T-010 #1 heritage,
+     T-018 #4 no religion, T-018 #7 the birthday confession, T-009 Shockwave's
+     name, which does not exist yet) all land on this story. Rewrite from an
+     outline after Arc 1. -->
 
 Years later, when people ask me what it felt like the first time, they mean the flying. The lifting. The party trick version. I let them mean that. It's easier than telling them the first time that mattered, I wasn't lifting anything. I was standing very still in the middle of a street that used to have a Duane Reade on the corner, and there was a sound in my ears like a tuning fork that wouldn't stop, and my hands were doing something my hands have never done before or since, which was nothing at all. Just hanging there at my sides. Empty. Steady.
 
@@ -15,7 +23,7 @@ That's the picture. Before I tell you what put it there, I want to tell you abou
 
 *
 
-I turned sixteen on a Tuesday in March, and my mother made a cake with actual buttercream because the store kind, she said, tasted like a candle. We ate at the kitchen table with the good plates, the ones with the gold rim that only came out for birthdays and the one time the parish priest visited. My father sat at the head of the table the way he always did, like the chair had been assigned to him by a committee, and he watched me blow out sixteen candles and said, "Sixteen. You know what I was doing at sixteen? Working. Every day after school, my father's shop, four to close." He wasn't looking at me when he said it. He was looking at the candles, at the smoke still coming off them, like the smoke was the actual subject and I was incidental to it.
+I turned sixteen on a Tuesday in March, and my mother made a cake with actual buttercream because the store kind, she said, tasted like a candle. We ate at the kitchen table with the good plates, the ones with the gold rim that only came out for birthdays and the week after his grandfather died. My father sat at the head of the table the way he always did, like the chair had been assigned to him by a committee, and he watched me blow out sixteen candles and said, "Sixteen. You know what I was doing at sixteen? Working. Every day after school, my father's shop, four to close." He wasn't looking at me when he said it. He was looking at the candles, at the smoke still coming off them, like the smoke was the actual subject and I was incidental to it.
 
 My mother put her hand flat on the table. Not on his arm. On the table, between them, like she was holding a door open that wanted badly to close.
 

@@ -7,6 +7,12 @@ tags: [writing-guide, style, voice, tone]
 
 Consolidated from the original story bible's tone/genre notes and the craft instructions embedded throughout the arc-by-arc outline. Apply this to any short story added to `stories/`.
 
+
+## World rules that bind the prose
+
+- **No real religion exists in this world.** No priest, parish, church, mass, prayer, scripture, saint or God — as institutions, as practices, or as figures anyone invokes. The world's moral framework (`../story-bible/moral-framework.md`) is **never named** and never explained; it reaches the page only as things people do. See that file for the household practices and the rule governing them.
+- **No character uses the words angel, devil or god about anyone.** Vector reads as angel-coded and Vinny as devil-coded to the *reader*, by visual literacy the characters do not share. Write the shapes; let the reader do the naming. (The devil in Vinny's arc is a separate matter — a real entity in this world, not a religious metaphor.)
+
 ## Format
 
 Prose first, always. Novel/short-story form takes priority over any illustrated or hybrid treatment. A double-page illustration per chapter is a possible later layer — never a substitute for the prose doing the work.
@@ -14,6 +20,16 @@ Prose first, always. Novel/short-story form takes priority over any illustrated 
 ## Length — two kinds of piece
 
 Every story in `stories/` declares which kind it is in its frontmatter (`story_type`, see `../stories/CLAUDE.md`). Move between the two freely, piece by piece — but **arc-advancing stories are the default and should outnumber single-beat pieces.**
+
+**Word-count bands (binding).**
+
+| Band | Status |
+|---|---|
+| 3,000–5,000 | **Target.** Where an `arc-advancing` story should land. |
+| 1,500–3,000 or 5,000–7,500 | **Warning.** Allowed, but flag it in the eval and say why the story needed the room. |
+| under 1,500 or over 7,500 | **Not allowed** for `arc-advancing`. Restructure or reclassify. |
+
+A `single-beat` piece is exempt from the floor — see below.
 
 **Arc-advancing story — target 3,000–5,000 words.** The main form. Carries a protagonist from a real point A to a real point B with a want and an obstacle, and moves the arc it sits in. The range is wide on purpose: long enough for genuine scene-level development, short enough to draft, finish, and evaluate in a sitting or two. Room in that range goes toward earning the emotional turn — a scene that needs to breathe, a beat that needs setup — never toward padding to clear the floor. Running past 5,000 isn't wrong; flag it and decide deliberately whether it's a short story stretching or the start of something arc-length.
 

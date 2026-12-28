@@ -3,7 +3,7 @@
 Six files, covering three stages of making a story. Read `style-guide.md` and `story-laws.md` before drafting prose; read `outline-checklist.md` and `character-journey-worksheet.md` before sequencing a new arc or story, ahead of drafting; run `eval-checklist.md` against a finished draft before filing it as done.
 
 **Drafting prose (scene-level):**
-- `style-guide.md` — tone, voice, prose technique, and the short-story length target (1,500–4,000 words). Preferences, but firm ones. This is the drafting-ready version to follow — it already incorporates the sustained-dialogue and mostly-present-tense defaults from `fiction-style-profile.md`.
+- `style-guide.md` — tone, voice, prose technique, and the short-story length targets (**arc-advancing: 3,000–5,000 words; single-beat: no floor, typically 800–1,500**). Preferences, but firm ones. This is the drafting-ready version to follow — it already incorporates the sustained-dialogue and mostly-present-tense defaults from `fiction-style-profile.md`.
 - `story-laws.md` — hard canon constraints. Not preferences. If a story idea conflicts with one of these, flag it rather than resolve it silently.
 - `fiction-style-profile.md` — the reader-preference research (real books ranked against each other) that `style-guide.md`'s prose defaults were derived from — still real preference rules, just not yet in imperative, drafting-ready form. If it and `style-guide.md` ever seem to disagree, that means the profile hasn't been fully folded in yet — fix `style-guide.md` rather than splitting the difference while drafting.
 

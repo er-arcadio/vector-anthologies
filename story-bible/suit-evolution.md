@@ -37,6 +37,17 @@ devil or fallen-angel coded (see `characters/vinny-black.md`). The
 contrast is meant to be legible at a glance when they're on the page
 together.
 
+**Reader-only coding rule (T-018 spec §8).** Angel and devil coding is
+the reader's, never the world's. This bible and craft notes may say
+"angel-coded" and "devil-coded" as shorthand. **No character in Era 1
+ever uses those words**, because this world has no angels and no devils
+to compare anyone to (and no real religion — see `moral-framework.md`).
+Write the shapes — white, tan, gold, deliberately humble; black with
+hints of red — and let the reader do the naming the characters cannot.
+This does **not** touch the devil in Vinny's arc: that is a real entity
+in this world, not a religious metaphor (see `characters/vinny-black.md`),
+and Vinny's magic stays outside the power system, unexplained.
+
 **The color arc has three stages, mapped loosely onto the
 silhouette/material progression above — exact arc boundaries are not
 yet decided and should be settled when a specific story needs them,

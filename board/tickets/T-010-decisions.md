@@ -63,11 +63,11 @@ Also the only one of the three with **no religious root**, so it survives either
 
 **Author's call:** recommendation accepted. The two-family on the block he grew up on. Reclassifies his cataloguing of Eli from character trait to displacement: he is checking his one asset.
 
-## 8 ✅ SETTLED — Héctor
+## 8 ✅ SETTLED — Hector
 
-**Author's call:** Héctor, *"as in hectic."* Rejected **Willie** (*"gives 'will he'"*) and **Ismael** (*"religiously a prophet — I don't think the father is prophetic in the story"*).
+**Author's call:** Hector, *"as in hectic."* Rejected **Willie** (*"gives 'will he'"*) and **Ismael** (*"religiously a prophet — I don't think the father is prophetic in the story"*).
 
-**No pushback, and the name is better founded than the sound-association.** Héctor is Greek *Hektōr*, from *ekhein*, "to hold fast" — glossed **"holder," "anchor," "one who holds the line."** For a man whose want is now *to have been worth the hours*, one thing with his name on it, held onto, that is nearly on-the-nose while remaining an entirely ordinary name for a Dominican man born in 1966.
+**No pushback, and the name is better founded than the sound-association.** Hector is Greek *Hektōr*, from *ekhein*, "to hold fast" — glossed **"holder," "anchor," "one who holds the line."** For a man whose want is now *to have been worth the hours*, one thing with his name on it, held onto, that is nearly on-the-nose while remaining an entirely ordinary name for a Dominican man born in 1966.
 
 Both rejections hold. *Willie* is a real problem in a story asking whether he will. *Ismael* is prophetic and, worse, *Moby-Dick*'s Ishmael is the survivor who tells the tale — that is Eli's job. **Ángel** stays rejected too: the angel/devil coding around Vector and Vinny makes it a loud accident.
 
