@@ -83,6 +83,8 @@ This is the hardest instruction to get right and the easiest to overdo. Rules of
 
 ## Fight writing
 
+See `fight-inspiration.md` for the powers and fights the author loves, and a short check to run on any fight.
+
 - Every ability used should visibly affect its environment — nothing is clean or silent (see `story-bible/power-system/abilities-environmental-effects.md` for the specific physical consequences of each power).
 - A fight's stakes should be traceable to character, not just spectacle — what does this specific confrontation cost, reveal, or force a character to choose that a different opponent wouldn't?
 - Restraint is more dramatically interesting than escalation. A character choosing not to use their strongest option, and what that choice costs them, is worth more page time than the option itself.
