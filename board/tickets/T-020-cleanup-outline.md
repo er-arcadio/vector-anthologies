@@ -317,6 +317,8 @@ The foreshadow survives intact and arguably improves, because it is now **pure i
 ## 5c. Author's decisions, 2026-12-31 — these also override the beats
 
 - **It's a test, not homework.** Wherever the outline or draft has a problem set due, he is studying for a test in the morning.
+- **It opens just after the blast.** Eli is in the wrecked room with feathers coming down, counting his books and working out how long they'd take to put back. Quietly strange, with the panic underneath. We don't know what happened yet. Then he goes back over it in order, the way his mother taught him: studying, the helplessness, the surge. Once the story catches up with the room, it carries on forward.
+- **Keep the reader oriented.** Show the room as it is now and, in the retelling, as it was.
 - **Revision approved, on hold.** The author has new ideas that may change the context. Take those first, then revise once, using the principles in T-021 and the board's errors.
 
 ## 6. Open questions
