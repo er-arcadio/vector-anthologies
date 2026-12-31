@@ -13,7 +13,7 @@ The author owns **ideas, structure, and final approval**. The Lead Editor runs e
 | 2 | Continuity pre-check | story-bible-keeper | Conflicts and gaps for this story | (feeds G3) |
 | 3 | Worksheet + outline | **author**, supported by development-editor | Author's outline, pressure-tested against `outline-checklist.md`, with the story-shape block complete | **G3** Author confirms the outline is ready to draft |
 | 4 | Draft | drafting-author | Draft in `stories/...` with full frontmatter | (internal) |
-| 5 | Eval | anyone **except** the drafter | `eval-checklist.md` run, `eval_status` recorded | (internal) |
+| 5 | Eval | anyone **except** the drafter | `eval-checklist.md` run, including the slop pass (`no-slop.md`, line-editor); `eval_status` recorded | (internal) |
 | 6 | Board of advisors | board-of-advisors | `<slug>.board-review.md` sidecar | (internal) |
 | 7 | Revision | drafting-author | Revised draft | **G4** Author approves the story |
 | 8 | Line pass | line-editor | `<slug>.line-review.md` markup sidecar | (internal) |

@@ -66,6 +66,46 @@ Adult content, including sex scenes, is permitted where it serves character arc 
   - **Unflinching, not shocked.** She is telling a genuinely dark, at points explicit story — violence, death, sex, the worst things people do to each other and to themselves — without flinching from it and without performing shock at it either. Her composure isn't coldness; it's the calm of someone who has seen a very great deal and still cares about every person she's telling you about.
   - **Flat delivery for horror, specifically.** For antagonist interiority or scenes Eli isn't present for, and above all for the horror-hum beats: flat, even prose. Wrong or unsettling details are treated as ordinary — no dramatic emphasis, no dread music. The horror lives in the flatness, not in the framing — this is that same warm, patient narrator choosing not to editorialize, not a colder voice taking over.
 
+## Openings
+
+The first few lines set the tone for the whole story, so they should carry its main feeling. For Arc 1 Eli that is usually fear, and the need to control it.
+
+- **Put the feeling in what he's doing.** "I was anxious" tells us. A boy redoing a problem he has already done four times, at one in the morning, because he can't bear not to have it, shows us.
+- **Open on pressure.** Within the first paragraph the reader should sense that something is wrong or about to be.
+- **Don't open on background or a clever remark.**
+
+## Let the reader see the room
+
+Before anything big happens in a place, give the reader enough to follow it: how big the room is, where the door and window are, where he is, and what's near him.
+
+- **Two to four sentences, early, through what he's doing or how he feels about the place.** Not an inventory.
+- **Name the things that will matter later.** If a bookcase is going to fall, we should have seen it standing.
+- **When someone moves, say from where to where.** "Until the bed stops me" only works if we know how far away the bed was.
+
+## Pressure the reader can feel
+
+If a story runs on a deadline or a threat, the reader has to feel it as well as know it.
+
+- **Know what's squeezing him**, usually several things at once: time, noise, his own body, what he has to work with, not understanding what's happening.
+- **Let them collide.** The fast way is the loud way. The quiet way takes too long.
+- **Bring each one back.** A clock mentioned once is a fact. A clock he keeps checking, with less done than he hoped, is pressure.
+- **Let it change how he thinks.** Under pressure he loses his place, does things in the wrong order, starts a job and drops it. Calm, orderly narration tells the reader everything's fine.
+
+## Train of thought
+
+Young Eli isn't emotionally self-aware. That means he can't **name** what he feels. It doesn't mean he feels little. It comes out sideways, and the narration should show it.
+
+- **Self-blame.** "Fuck, I always do shit like this."
+- **False calm.** "This is fine. This is totally fine. Maybe Dad won't even notice."
+- **Spiralling.** One worry sets off the next until he's considering something absurd, like climbing out of the broken window.
+- **Method.** Counting, measuring, making a plan. This is how he holds himself together, so it should show up when he's scared and slip when he's more scared.
+
+Mix them. The method is his signature, but a page of nothing else reads like a report. Let him swear, contradict himself and be wrong.
+
+**Units.** He's American. He thinks in feet, inches, pounds and Fahrenheit. Metric belongs in physics homework and lab notes.
+
+**Swearing.** Fine, in his thoughts. Avoid "God," "Jesus," "hell" and "damn," because this world has no religion for them to come from.
+
 ## The horror register — how to write the hum
 
 This is the hardest instruction to get right and the easiest to overdo. Rules of thumb pulled directly from how it was handled across the Vector arcs:
@@ -76,6 +116,14 @@ This is the hardest instruction to get right and the easiest to overdo. Rules of
 - **Comedy is a release valve, not a tone shift.** Light human-moment comedy should exist to make the hum land harder by contrast, not to lighten the story's actual direction.
 
 ## Dialogue
+
+**What it's for.** Dialogue is something people do to each other. Elizabeth Bowen put it as "Speech is what the characters do to each other"; Robert McKee treats every line as an action taken to get something. The raw emotion is real, but it usually sits underneath the words. Before writing an exchange, know:
+
+1. **What each person wants from the other**, right now.
+2. **What each is hiding or avoiding.**
+3. **What's different by the end.**
+
+Then check the lines. **Cover the names: can you tell who's speaking?** If both people sound equally calm and equally brief, the scene is flat, however true it is. A sleepy, worried mother trails off, repeats herself, asks the wrong question. A panicking boy answers too fast, explains too much, says something odd. Short lines are still the default. Short doesn't mean neutral.
 
 - **Sparse and sustained — not either/or.** Keep individual lines terse and unexplained: subtext should live in word choice and deflection, not in narration stepping in to interpret. And once a scene is in dialogue, stay in it — let the exchange run for a real stretch rather than cutting back to narration between nearly every line. These are different axes (how much any one line says vs. how often narration interrupts), and the model for having both at once is Higgins-style dialogue: short, clipped lines, run consecutively with almost no narration between them. See `fiction-style-profile.md` for the reasoning behind the sustained-exchange half of this.
 - The most important conversations are often the ones that "never say what they're actually about." Don't over-explain a relationship in dialogue that's already been established through action.
