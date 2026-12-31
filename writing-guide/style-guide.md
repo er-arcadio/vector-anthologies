@@ -73,6 +73,9 @@ The first few lines set the tone for the whole story, so they should carry its m
 - **Put the feeling in what he's doing.** "I was anxious" tells us. A boy redoing a problem he has already done four times, at one in the morning, because he can't bear not to have it, shows us.
 - **Open on pressure.** Within the first paragraph the reader should sense that something is wrong or about to be.
 - **Don't open on background or a clever remark.**
+- **Consider starting at the strangest moment,** then make the reader wait for the how. Strange can be quiet: a boy counting his books at one in the morning, working out how long they'd take to put back, is odd enough out of context. Blood on his hands is louder and does the same job. Look for the strange moment in every story, but don't open every story on it, or it becomes a trick.
+
+Wherever a scene starts, it should leave the reader asking something, and a later one should answer it. The reader can be curious. They shouldn't be lost: they still need to know who they're with and where.
 
 ## Let the reader see the room
 
