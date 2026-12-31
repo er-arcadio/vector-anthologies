@@ -1,3 +1,33 @@
+# Board of advisors: "Cleanup," second draft
+
+Read 2026-12-31, before the line editor's cuts. The board flags; the author decides.
+
+## What works
+The opening is strange and scared without announcing it. At the door, two people want different things: "It shook my water" and "You'd tell me if they fell on you" are hers alone. The sore shoulder that "isn't my shoulder" is the best bodily clue.
+
+## Did it overdo the author's notes?
+Mostly no. Closest: helplessness is stated, then restated in the notebook; the wry paragraph endings are becoming a habit; the room description is slightly a floor plan.
+
+## Flags, strongest first
+1. **June: the window is dropped.** He fears Mr. Wojcik will see it from the sidewalk, then stands on that sidewalk and never looks at it.
+2. **June: one lesson, many times.** Feathers, towel, bookcase and wedge all say "don't grab." Readers may spot the design early.
+3. **June: luck has moved.** The failed lift shakes the books loose, so his worst failure is also his biggest help.
+4. **Alice: Emely still has no want of her own on the page.**
+5. **Yvonne: many signs that she knows.** Readers may be well ahead of him by the saucer.
+6. **Priya: quick recovery** between the failed lift and raising the bookcase.
+
+## From the first draft
+Resolved: the lit hallway, desk depth, creaking board, units, drawer, wedged books, arrows, covering the hole by luck. Remains: Emely's want.
+
+## Where the room disagreed
+- **The towel.** Marcus loves the boy's delight in it. Tomás feels the fear drain away.
+- **The notebook.** June thinks "out of ideas" nearly solves the mystery for him. Marcus says "Could be the shoes" proves he hasn't seen it.
+
+## The question for the author
+When Eli gets into bed, should the reader believe he got away with it, or already know that he didn't?
+
+---
+
 # Board of advisors: "Cleanup"
 
 Read 2026-12-28, first draft (4,753 words). The board flags; the author decides.
