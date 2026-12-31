@@ -1,7 +1,7 @@
 ---
 title: "What It Feels Like"
 tags: [powers, sensation, eli, interiority]
-status: proposed 2026-12-31 from the author's notes on "Cleanup". Becomes canon when he merges it.
+status: canon, approved by the author 2026-12-31
 ---
 
 # What It Feels Like
