@@ -93,7 +93,12 @@ If a story runs on a deadline or a threat, the reader has to feel it as well as 
 
 ## Train of thought
 
-Young Eli isn't emotionally self-aware. That means he can't **name** what he feels. It doesn't mean he feels little. It comes out sideways, and the narration should show it.
+Young Eli is an ordinary teenage boy who hasn't had much time to understand or reflect on his feelings. He isn't autistic, and he should never read as cold, robotic or puzzled by people. His blind spots are specific:
+
+- **What's going on between him and other people.** He can miss what someone feels toward him, or what he feels toward them.
+- **Feelings too big to think through.** They decide what he does before he notices them.
+
+Everyday feelings he has and shows like anyone else. The big ones come out sideways, and the narration should show it.
 
 - **Self-blame.** "Fuck, I always do shit like this."
 - **False calm.** "This is fine. This is totally fine. Maybe Dad won't even notice."
