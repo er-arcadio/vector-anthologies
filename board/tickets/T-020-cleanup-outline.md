@@ -10,7 +10,7 @@ gate: G3
 blocked_by:
 estimate: M
 created: 2026-12-18
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 # PROPOSAL — not an approved outline
@@ -313,6 +313,11 @@ This is the story's thesis and it is already the arc's. `plot-outline/arc-01.md`
 **Taken, and it is cleaner than my version.** The pillow bursts from ordinary force — seams blown, down everywhere, a room full of drifting white that will not settle for twenty minutes and cannot be bagged. No subatomic anything, which means **no collision with `arc-by-arc-power-progression.md`**, where deconstruction is a Stage 1 ability in Arc 3. He does not get a power six years early; he bursts a pillow.
 
 The foreshadow survives intact and arguably improves, because it is now **pure image**. A reader who reaches the Arc 5 killing and its particle fog recognises the picture without ever having been told the two are related — and they are not, mechanically. That is a rhyme rather than a plant, and rhymes do not have to be paid off.
+
+## 5c. Author's decisions, 2026-12-31 — these also override the beats
+
+- **It's a test, not homework.** Wherever the outline or draft has a problem set due, he is studying for a test in the morning.
+- **Revision approved, on hold.** The author has new ideas that may change the context. Take those first, then revise once, using the principles in T-021 and the board's errors.
 
 ## 6. Open questions
 
