@@ -11,6 +11,20 @@ A template. Fill one out per POV/major character **before** outlining events for
 
 **Character:** ___________
 
+**Goals**
+- [ ] **Legacy** — who they want to become; the long-term goal behind everything: ___________
+- [ ] **Short-term goal(s)** — what they're after in *this* story: ___________
+
+**Obstacles in this story**
+- [ ] **Identity** — the skill they lack, or the trait or upbringing that works against them: ___________
+- [ ] **Situational** — a thing in the way, a person (hardest when it's someone they care about), a clash with who they are or another of their goals, or a mix: ___________
+
+**What the reader must see**
+- [ ] The short-term goal and the situational obstacle are **clear in this story**.
+- [ ] Legacy and identity can build up **across stories**. Shown once, they can go unmentioned for the next two and still be true. Which part does this story show, if any? ___________
+- [ ] The short-term conflict is resolved by the end, or deliberately left for a part two. The big ones take many stories.
+
+**The deeper arc**
 - [ ] **Want** (stated goal, what they're chasing): ___________
 - [ ] **Need** (what they actually have to learn/accept to grow): ___________
 - [ ] **The gap** — one line on how want and need conflict, or will eventually: ___________
@@ -19,6 +33,8 @@ A template. Fill one out per POV/major character **before** outlining events for
 - [ ] **Stakes if they fail the want:** ___________
 - [ ] **Cost if they succeed at the want:** ___________ (what does winning take from them?)
 - [ ] **Cost if they get the need instead:** ___________ (what do they have to give up on the want?)
+
+**Strengths and weaknesses depend on the goal.** A strength is a trait that helps with what this person wants. A weakness is a trait that works against it. The same trait can be one person's strength and another's weakness, or change sides when the goal changes.
 
 **Strengths → obstacle type they're naturally equipped for:**
 - [ ] Strength 1: ___________ → handles which obstacle type well (external/interpersonal/internal)?

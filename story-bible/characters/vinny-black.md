@@ -31,4 +31,6 @@ tags: [character, antagonist, vinny]
 
 -   **The devil's influence:** Never face-to-face. Through ritual, symbolism, the book. Shadow wrong. Clocks stopping. Animals avoiding him. Theo tracking the change before anyone else. The horror is that there is no single moment the door opened. There is no moment. That's the point.
 
+-   **Influence, but his decision (settled 2026-12-31):** The influence tempts, flatters and offers. It never decides for him. At every step down, Vinny makes the choice, for a reason the reader understands. This doesn't add a moment when the door opened: each choice looks small and sensible, and only the sum is terrible.
+
 -   **Arc 7 truth:** Vinny disappearing mid-fight is an act of will. He felt himself becoming a door rather than a person and made his last autonomous choice: close the door. He chose himself at the last possible moment. What that cost him is left unanswered.
