@@ -26,7 +26,7 @@ Development and canon repo for the *Vector* series (primary story) and a seconda
 
 ## Before writing any prose
 
-1. Read `writing-guide/style-guide.md` — tone, voice, and prose rules (including the 3,000–5,000 word short-story length target). Non-negotiable.
+1. Read `writing-guide/style-guide.md` — tone, voice, and prose rules (including the 3,000–5,000 word short-story length target). Non-negotiable. Read `writing-guide/no-slop.md` with it.
 2. Read `writing-guide/story-laws.md` — hard canon constraints that must never be contradicted.
 3. Read `story-bible/moral-framework.md` — the world has **no real religion**, and its moral framework is **never named** on the page. It appears only as things people do, chiefly the household practices Eli was raised in. Nobody explains, argues for or defends it.
 4. Read the relevant `story-bible/` files for the character/arc/power involved. Treat `story-bible/` as source of truth; never invent canon that isn't there without flagging it as new.

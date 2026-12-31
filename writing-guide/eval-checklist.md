@@ -85,6 +85,20 @@ checks below apply (`style-guide.md` → Length).
   of the sustained-exchange default even if each individual line is
   appropriately terse — the two axes (line length, interruption frequency)
   are independent and both need to pass.
+- [ ] **Slop pass** (`no-slop.md`), by someone other than the drafter, before
+  the author sees the draft. Quote each line caught with its pattern number.
+  Read the last line of every scene in a row: more than two neat buttons is a
+  flag.
+- [ ] **Opening:** do the first lines carry the story's main feeling through
+  what the character is doing?
+- [ ] **The room:** before the first big physical event, could a reader sketch
+  the space and say where the character is in it?
+- [ ] **Pressure:** list what is squeezing the character. Does each one come
+  back, and do they get in each other's way?
+- [ ] **Dialogue does something:** each speaker wants something, and with the
+  names covered you can tell them apart.
+- [ ] **Train of thought:** is there self-blame, false calm, spiralling and
+  humour alongside the method? Are the units American?
 - [ ] **Horror register** stays a background hum: planted without
   follow-up explanation in the same scene, absence over performed grief,
   no ambiguous thread over-confirmed. If a wrong detail gets explained
@@ -97,7 +111,9 @@ checks below apply (`style-guide.md` → Length).
 - [ ] **Research anchor** (if a power/consequence is on the page): does it
   trace to something real, or is it flavor text standing in for a
   mechanism? Check against
-  `story-bible/power-system/physical-consequences-and-canon.md`.
+  `story-bible/power-system/physical-consequences-and-canon.md`. For how it
+  feels from the inside, check `story-bible/power-system/what-it-feels-like.md`
+  and make sure no later sensation arrives early.
 - [ ] **Young Eli's voice** (if the story is set in Arcs 1–4, ages
   16–21): does his in-scene interiority actually read like a teenager's —
   cause-and-effect minded, fixated on what he already cares about, low
