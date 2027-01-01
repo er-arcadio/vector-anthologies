@@ -351,6 +351,17 @@ Overall: likes it a lot more from the second scene on. "It's funny cause it's re
 
 **Third draft done, 2027-01-01.** Slop pass and board read complete. Waiting for the author at G4.
 
+## 5e. Author's notes on the third draft, 2027-01-01
+
+**No fourth draft until these are all settled with him.**
+
+- **The admission:** yes, it's a little late. Either he half realizes on the spot, or he's in disbelief and too busy cleaning for it to sink in. *Settling.*
+- **Mr. Wojcik:** he didn't choose the name and wonders if it deserves more thought. *Settling.*
+- **Eli's Spanish:** is he fluent, or a "no sabo"? Decide by what suits the Colombia arc. *Settling.*
+- **"Electric" and the dusting:** feels random. Needs a reason, or goes. *Settling.*
+- **"No skipping ahead to the bad part":** approved. "This is great."
+- **The opening line:** "It's maybe a hundred things" is too vague to be strange. *Settling.*
+
 ## 6. Open questions
 
 **Resolved 2026-12-19. The author took the recommendations on Q1, Q2, Q3 and Q5–Q10, and answered Q4 with an addition (below).** The original questions and recommendations are kept for the record.
