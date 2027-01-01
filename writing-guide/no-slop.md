@@ -34,7 +34,7 @@ Examples marked with a title are real lines from our drafts.
 | 9 | **Drama by fragment.** Clipped fragments to force weight. | "Empty. Steady." (*The Name First*) | Write the sentence. |
 | 10 | **Precision as personality.** Numbers standing in for thought. | *Cleanup* has a number or measurement about every 49 words. | Keep the ones that raise the pressure or show him off. See "Train of thought" in `style-guide.md`. |
 | 11 | **Labelled feeling.** | "it's honestly pretty funny" (*Cleanup*) | Make it funny. |
-| 12 | **One trick, repeated.** Any good move used so often it becomes a tic: em dashes, a sentence shape, a running joke. | Thirteen em dashes in 2,400 words (*The Name First*) | Find the repeats in a full read, then keep the best one. |
+| 12 | **One trick, repeated.** Any good move used so often it becomes a tic: em dashes, a sentence shape, a running joke, one image for the same thing (feathers as "snow"). | Thirteen em dashes in 2,400 words (*The Name First*) | Find the repeats in a full read, then keep the best one. |
 | 13 | **Recap.** Telling the reader what they just watched, in a notebook, a letter or a conversation. | The trial notes in *Cleanup*, draft two | Only include what's new: what he thinks, guesses, leaves out, or hasn't told us. |
 
 ## Don't overdo it

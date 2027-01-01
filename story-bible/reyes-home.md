@@ -10,7 +10,7 @@ For keeping movement consistent between stories. **Don't describe all of it on t
 
 ## The building
 
-A two-family house in Jersey City. The Reyeses rent the **top floor**. Their landlord, **Mr. Wojcik**, lives on the **ground floor** and takes his hearing aids out at night. One flight of stairs runs from the Reyeses' hall down to the front door and the street. The fourth and ninth steps are loud.
+A two-family house in Jersey City. The Reyeses rent the **top floor**. Their landlord, **Mr. Wojcik**, lives on the **ground floor** and takes his hearing aids out at night. He owns a two-family house, which is exactly what Hector is secretly saving for (`characters/hector-reyes.md`), so Hector pays rent every month to the man who has what he wants. Nobody says so. One flight of stairs runs from the Reyeses' hall down to the front door and the street. The fourth and ninth steps are loud.
 
 **Going to the kitchen never involves stairs. Leaving the house always does.**
 

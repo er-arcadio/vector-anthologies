@@ -353,14 +353,16 @@ Overall: likes it a lot more from the second scene on. "It's funny cause it's re
 
 ## 5e. Author's notes on the third draft, 2027-01-01
 
-**No fourth draft until these are all settled with him.**
+All settled 2027-01-01. Ready for the fourth draft.
 
-- **The admission:** yes, it's a little late. Either he half realizes on the spot, or he's in disbelief and too busy cleaning for it to sink in. *Settling.*
-- **Mr. Wojcik:** he didn't choose the name and wonders if it deserves more thought. *Settling.*
-- **Eli's Spanish:** is he fluent, or a "no sabo"? Decide by what suits the Colombia arc. *Settling.*
-- **"Electric" and the dusting:** feels random. Needs a reason, or goes. *Settling.*
-- **"No skipping ahead to the bad part":** approved. "This is great."
-- **The opening line:** "It's maybe a hundred things" is too vague to be strange. *Settling.*
+- **The admission:** when the bookcase lifts at 2am he half knows it was him. Then the bag bursts and there's no time to think. It catches up with him in bed, and in the notebook he writes it down.
+- **Mr. Wojcik:** the name stays. He owns the kind of house Hector wants. Not explained in this story.
+- **Eli's Spanish:** understands nearly everything, speaks it badly. The French joke stays, and his mother doesn't know.
+- **"Electric":** the joke wasn't clear. Make it "electric bill," or have Eli set it up by saying his father gets on him about wasting electricity. At 4am Hector finds the kitchen light on and doesn't say it.
+- **"No skipping ahead to the bad part":** approved.
+- **The opening:** "Two Monopolys, one Scrabble, nine photo albums, one volcano. Ten seconds each, and I can have everything back on the shelf by one-thirty, if it would just stop snowing in my room." The volcano turns out to be his fourth-grade report.
+- **Meticulousness:** a few moments of it throughout, never drawn-out calculations.
+- **Snow:** three times at most in the whole story. Otherwise "damn"-free plain annoyance: these feathers, all this crap in the air, an exploded pillow.
 
 ## 6. Open questions
 

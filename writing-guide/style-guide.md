@@ -110,6 +110,8 @@ Everyday feelings he has and shows like anyone else. The big ones come out sidew
 
 **He estimates.** Someone good at math does it in his head by rounding: "a couple hundred pounds," "half an hour, maybe more." Exact figures make him sound neurotic and afraid of mistakes. Save them for the clock, real physics, and the rare moment when being exact is the joke.
 
+**He's meticulous about things more than sums.** "Two Monopolys, one Scrabble, nine photo albums" shows it better than a calculation. A few moments of it in a story are enough. Never make the reader follow the arithmetic.
+
 Mix them. The method is his signature, but a page of nothing else reads like a report. Let him swear, contradict himself and be wrong.
 
 **Units.** He's American. He thinks in feet, inches, pounds and Fahrenheit. Metric belongs in physics homework and lab notes.
