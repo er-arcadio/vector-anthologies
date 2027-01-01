@@ -1,3 +1,15 @@
+# Board of advisors: "Cleanup," fourth draft
+
+Read 2027-01-01. Short final read. **Ready for the author.**
+
+- **The changes work:** the opening, when he knows it's him, "Electric bill," and the French line.
+- **One contradiction, since fixed:** the science books get used, but the bookcase was said to hold only things nobody opens.
+- **June:** "That's me" was more certain than "half knows." Since softened.
+- **Alice:** the second crash still gets no response from his mother, beyond the kitchen light.
+- **Yvonne:** he explains her away twice, so readers may be well ahead of him.
+
+---
+
 # Board of advisors: "Cleanup," third draft
 
 Read 2027-01-01, before the line editor's trims. The board flags; the author decides.

@@ -353,7 +353,7 @@ Overall: likes it a lot more from the second scene on. "It's funny cause it's re
 
 ## 5e. Author's notes on the third draft, 2027-01-01
 
-All settled 2027-01-01. Ready for the fourth draft.
+All settled 2027-01-01. **Fourth draft done the same day** and waiting for the author at G4.
 
 - **The admission:** when the bookcase lifts at 2am he half knows it was him. Then the bag bursts and there's no time to think. It catches up with him in bed, and in the notebook he writes it down.
 - **Mr. Wojcik:** the name stays. He owns the kind of house Hector wants. Not explained in this story.
