@@ -1,3 +1,31 @@
+# Board of advisors: "Cleanup," third draft
+
+Read 2027-01-01, before the line editor's trims. The board flags; the author decides.
+
+**Ready for the author's decision.** Nothing structural in the way.
+
+## What works
+The door scene is the best thing here: the pants, "Listen," the knob that was turned the whole time. The bookcase raising is now quick and clear.
+
+## Overcorrected?
+Twice, both mild. The opening panic reads a little like the note it came from. The saucer was identified twice (since trimmed).
+
+## Flags, strongest first
+1. **June: the discovery comes after he has acted on it.** At two he shoves at the bookcase with his mind. At four he asks "Did I do that?" The notebook's "it's me" may feel late.
+2. **Yvonne: he explains his mother away too often.** It tilts the open question towards "she knows," and may make him look slow.
+3. **Alice: the second crash goes unanswered.** Restraint, or convenience?
+4. **Marcus: the jokes have a rhythm.** In places the fear drains out.
+
+## Emely
+A person now: practical, funny, persistent, and stung by "Thanks for coming." Nothing of her own yet, which her file needs somewhere in Arcs 1-5, not necessarily here.
+
+## Where the room disagreed
+- **The opening.** Marcus believes the swearing. June preferred the quiet strangeness alone.
+- **The crossed-out "mother at door."** Yvonne finds it the saddest line in the story. June finds it arranged.
+- **The pants.** Renata: exactly a family at 1am. Tomás: the comedy hides how alone he is.
+
+---
+
 # Board of advisors: "Cleanup," second draft
 
 Read 2026-12-31, before the line editor's cuts. The board flags; the author decides.

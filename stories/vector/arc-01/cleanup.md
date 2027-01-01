@@ -36,7 +36,7 @@ I was at my desk, facing the wall, with the window on my left and the door on my
 
 Then there was number eight. It's on the practice test, and my physics teacher told us there'd be one like it on the real one, which is in the morning. It's a block on a wedge. The block slides down, there's no friction anywhere, and the wedge is sitting on a floor that has no friction either, so while the block goes one way the wedge goes the other. Find the acceleration of the wedge. It's two sentences long and it has a little drawing.
 
-I did it four times. I got three different answers, and the one I got twice is wrong, because when I check the energy there's more at the bottom than there was at the top. He always says nothing is perfect, usually while handing back a ninety-six. But there's "not perfect," and then there's a block that makes free energy.
+I did it four times. I got three different answers, and the one I got twice is wrong, because when I check the energy there's more at the bottom than there was at the top. My teacher always says nothing is perfect, usually while handing back a ninety-six. But there's "not perfect," and then there's a block that makes free energy.
 
 So I read the whole chapter again. I drew it bigger. I tried starting at the end. I did it a fifth time, slowly, in my good handwriting, and I got to the bottom of the page and it was the same wrong answer, and I didn't have anything else. In the morning it was going to be sitting there in front of me, and I was going to sit there too, looking at it, while everybody else's pencils went. My eyes got hot, which is embarrassing even by yourself. I thought, *I can't, I can't do it, I can't*, and I was pressing so hard the pencil snapped,
 
@@ -198,7 +198,7 @@ It's coming from the wall. The corner of the desk went in, right next to where t
 
 This is all totally fixable. People fix walls. I shove the desk down toward the window to get it out of my way, and that's when I see the window.
 
-It's gone white in the middle. The cracks are so close together you can't see the streetlight through them, and they get farther apart toward the corners, and nothing's fallen out. All the pieces are holding each other in.
+It's gone white in the middle. The cracks are so close together you can't see the streetlight through them, and nothing's fallen out. All the pieces are holding each other in.
 
 Fuck. Okay. A bird hit it. A bird hit it from the inside. It's not even our window, it's Mr. Wojcik's, he owns the house. He lives downstairs and takes his hearing aids out at night, so he didn't hear anything, but he has eyes. He'll see it from the sidewalk and he'll tell my father, and we'll have to move, and my father will have to get that bookcase back down the stairs, all because I couldn't do a *wedge*. I'm trying to remember how old you have to be to work on a ship.
 
@@ -216,7 +216,7 @@ All that's left is to stand up the bookcase.
 
 Empty, I'd guess it's a couple hundred pounds, and it isn't empty. Photo albums are like bricks. Say four hundred. You only have to lift one end, so you're lifting half, and I weigh one twenty-eight.
 
-Take everything out first, then. But it's all underneath. There's a lip along the top that keeps that end an inch or two off the rug, so I lie on my stomach with my arm in up to the shoulder and feel around. Everything's wedged. I can't yank, because yanking is loud. In ten minutes I get one album, Scrabble, and a report on volcanoes I did in fourth grade. I got a check-plus. And that's only the top shelf. I can't even reach the others.
+Take everything out first, then. But it's all underneath. There's a lip along the top that keeps that end an inch or two off the rug, so I lie on my stomach with my arm in up to the shoulder and feel around. Everything's wedged. I can't yank, because yanking is loud. In ten minutes I get one album, Scrabble, and a report on volcanoes I did in fourth grade. I got a check-plus.
 
 At this rate I'll be done around breakfast.
 
@@ -252,13 +252,13 @@ They aren't just falling. They're all sliding a little, the whole roomful, away 
 
 I've got a towel from yesterday on the hook. I push it in along the bottom of the door to block them, and they come right up to it and sit against it. If I don't move, they just keep arriving. The only trouble is that when I lift my hand they all jump back.
 
-So I pour my glass of water on the towel.
+So I get the glass of water from next to my bed and pour it on the towel.
 
 It's so good. I leave a little gap at the top so the air still has somewhere to go, and I raise the shade a few inches so more of it gets in, and I sit on the back of the bookcase with my feet up and stay still. They come down off the ceiling and slide across the room and go to the towel, and when they touch it they go flat and stay there. It's a filter. Every couple of minutes I roll it over to a clean part. It's doing it by itself, and I'm eating a granola bar.
 
 By quarter to three it's got most of them. It's down to where you'd say, that kid should dust. I pull the shade back down, and I get on the floor with my phone and look under the door for the other six.
 
-The runner's clean. They must have blown around the corner.
+The runner's clean. They must have blown down the hall.
 
 *
 
@@ -276,7 +276,7 @@ It's ended up a foot to the left of where it goes. I've got my hip against it to
 
 I take my hip off it. I push the desk up against its side instead, and now there's just a gray crack.
 
-Everything goes back in by size. It takes about twenty minutes, so I was right about that.
+Everything goes back in by size. It takes about twenty minutes.
 
 *
 
@@ -326,15 +326,11 @@ I need a notebook that isn't for anything. The only one I can find is from Frenc
 
 I turn it over and start from the back, and I do it like a lab. I draw the room from above, how it was, and I put an arrow on everything that moved. The desk, the bookcase, the window. The pillow. Me, on the chair, going backward. I've never seen them all at once. They all point away from the same place, and it's where I was sitting.
 
-I was sitting there. I had a pencil in my hand. That's the only thing in the whole room I was touching.
-
-I write that down, because you're supposed to put what you observed.
-
-> Did not touch: desk. Bookcase. Window. Pillow.
+> Did not touch: bookcase. Window. Pillow.
 >
 > Did not touch bookcase 2nd time either.
 >
-> So: ~~telekinesis~~
+> So: <del>telekinesis</del>
 
 It looks so stupid. It looks like it should have a wizard next to it. I cross it out, and then I cross it out more.
 
@@ -350,7 +346,7 @@ It looks so stupid. It looks like it should have a wizard next to it. I cross it
 >
 > **Next:** Something small. A pencil. Do it on the floor so there's nowhere to fall. Do it when nobody's home.
 
-I had a line in there for one o'clock, *mother at door*. I can't figure out what it's evidence of, so I take it out.
+I had a line in there for one o'clock, *mother at door*. I can't figure out what it's evidence of, so I cross that out too.
 
 I read it over. Nothing on there is good news. But it's got a date at the top, and it's only a page, and my shoulders have come down from wherever they were. I think I'm actually hungry.
 
@@ -374,12 +370,21 @@ She looks at me. "How's your foot?"
 
 "What's wrong with my... It's good. It's a lot better."
 
-There's a saucer next to her cup, with the feathers from the hall in it. All six, the little curled ones. I look at the saucer. I look at the man pointing at traffic.
+There's a saucer next to her cup, with the feathers from the hall in it. All six. I look at the saucer. I look at the man pointing at traffic.
 
 She looks at my hand on the back of the chair, and I put it in my pocket. Then she gets down another cup, and fills it more than half with milk, and pours the coffee in on top. She picks up the saucer and moves it to the windowsill to make room, and puts the cup down in front of me.
 
 "Careful," she says. "It's hot."
 
 <!-- eval notes
-2027-01-01, third draft. Not yet evaluated.
+2027-01-01, third draft. Evaluated by line-editor (slop pass and checklist), then lead-editor. Board read: cleanup.board-review.md
+
+One recap cut, small trims made, four small errors fixed. No story-law or canon conflicts found.
+Accepted: three neat scene endings, one over the limit, because they're funny.
+
+Waiting on the author:
+- Final approval (G4).
+- Board's main flag: he acts on it at two, but only admits it in the notebook.
+
+New facts awaiting the author: Mr. Wojcik; Eli taking French; Hector saying "Electric" and dusting the bookcase; "no skipping ahead to the bad part" in the bedtime recount.
 -->

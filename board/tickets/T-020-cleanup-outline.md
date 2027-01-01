@@ -349,6 +349,8 @@ Overall: likes it a lot more from the second scene on. "It's funny cause it's re
 - **The bookcase** holds the family's overflow, not his books. It's in his room because that was the only wall it fit. See `story-bible/reyes-home.md`.
 - **Movement** follows `story-bible/reyes-home.md`. A light touch on the page.
 
+**Third draft done, 2027-01-01.** Slop pass and board read complete. Waiting for the author at G4.
+
 ## 6. Open questions
 
 **Resolved 2026-12-19. The author took the recommendations on Q1, Q2, Q3 and Q5–Q10, and answered Q4 with an addition (below).** The original questions and recommendations are kept for the record.
