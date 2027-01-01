@@ -3,14 +3,14 @@ id: T-020
 title: Bring Arc 1 "Cleanup" to a drafting-ready outline
 story: US-004
 epic: Drafting readiness
-status: awaiting_author
-assignee: development-editor
+status: in_review
+assignee: drafting-author
 priority: high
 gate: G3
 blocked_by:
 estimate: M
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-31
 ---
 
 # PROPOSAL — not an approved outline
@@ -314,6 +314,56 @@ This is the story's thesis and it is already the arc's. `plot-outline/arc-01.md`
 
 The foreshadow survives intact and arguably improves, because it is now **pure image**. A reader who reaches the Arc 5 killing and its particle fog recognises the picture without ever having been told the two are related — and they are not, mechanically. That is a rhyme rather than a plant, and rhymes do not have to be paid off.
 
+## 5c. Author's decisions, 2026-12-31 — these also override the beats
+
+- **It's a test, not homework.** Wherever the outline or draft has a problem set due, he is studying for a test in the morning.
+- **It opens just after the blast.** Eli is in the wrecked room with feathers coming down, counting his books and working out how long they'd take to put back. Quietly strange, with the panic underneath. We don't know what happened yet. Then he goes back over it in order, the way his mother taught him: studying, the helplessness, the surge. Once the story catches up with the room, it carries on forward.
+- **Keep the reader oriented.** Show the room as it is now and, in the retelling, as it was.
+- **Revision done, 2026-12-31.** Second draft written, slop pass and board read complete. Waiting for the author at G4.
+
+## 5d. Author's notes on the second draft, 2026-12-31
+
+Overall: likes it a lot more from the second scene on. "It's funny cause it's real."
+
+**Decided. Apply in the third draft:**
+- Quotation marks around "not perfect" and around "First this happened, then this, then this."
+- Opening needs a clearer "what the fuck is happening," how much he hates not being in control, and the threat of his parents finding this.
+- Cut "Leave them, you'll wake your father. Do it tomorrow." It solves the story in one line, and a few books wouldn't wake him.
+- Other things breaking never hurt him. Replace the sore shoulder with tingling or "something weird." Then correct `story-bible/power-system/what-it-feels-like.md`, which still suggests soreness and pain at a distance.
+- Estimate instead of exact numbers. Exact ones make him seem neurotic and afraid of mistakes.
+- Make it plain what bursts the bag in the second attempt.
+- His father is snoring, not breathing.
+- Cut the bookcase raising hard, especially its last paragraph. Look for other drawn-out parts, and judge them by whether they earn their place, not by word count.
+- "I look at that. I'd been about to drag it back." is unclear.
+- "Every time I shut my eyes the desk goes into the wall" is unclear. Say what's keeping him up: needing to get a grip on what happened and why.
+- In the notebook he takes in, for the first time, that he moved things without touching them. Writing it down gives him some closure.
+- The notebook should tell the reader things the story hasn't, not repeat it.
+- The feathers in the saucer confused him. Make it clear they're the ones from the hall.
+- Keep open how much his mother knows. He likes it as a quiet cliffhanger.
+- Look for room for one small philosophical thought.
+- Draw a map of the home, whether or not the story uses it. Settled already: the top floor of a two-family, so the kitchen is on his floor and the stairs lead down to the street.
+
+**Settled 2027-01-01:**
+- **Feathers stay,** with his surprise that the pillow had real ones in it.
+- **What she's told:** he got mad about the test and took it out on the bookcase, and the whole thing came down. She tells him to get it up before his father sees it, and offers to help. He says no.
+- **The bookcase** holds the family's overflow, not his books. It's in his room because that was the only wall it fit. See `story-bible/reyes-home.md`.
+- **Movement** follows `story-bible/reyes-home.md`. A light touch on the page.
+
+**Third draft done, 2027-01-01.** Slop pass and board read complete. Waiting for the author at G4.
+
+## 5e. Author's notes on the third draft, 2027-01-01
+
+All settled 2027-01-01. **Fourth draft done the same day** and waiting for the author at G4.
+
+- **The admission:** when the bookcase lifts at 2am he half knows it was him. Then the bag bursts and there's no time to think. It catches up with him in bed, and in the notebook he writes it down.
+- **Mr. Wojcik:** the name stays. He owns the kind of house Hector wants. Not explained in this story.
+- **Eli's Spanish:** understands nearly everything, speaks it badly. The French joke stays, and his mother doesn't know.
+- **"Electric":** the joke wasn't clear. Make it "electric bill," or have Eli set it up by saying his father gets on him about wasting electricity. At 4am Hector finds the kitchen light on and doesn't say it.
+- **"No skipping ahead to the bad part":** approved.
+- **The opening:** "Two Monopolys, one Scrabble, nine photo albums, one volcano. Ten seconds each, and I can have everything back on the shelf by one-thirty, if it would just stop snowing in my room." The volcano turns out to be his fourth-grade report.
+- **Meticulousness:** a few moments of it throughout, never drawn-out calculations.
+- **Snow:** three times at most in the whole story. Otherwise "damn"-free plain annoyance: these feathers, all this crap in the air, an exploded pillow.
+
 ## 6. Open questions
 
 **Resolved 2026-12-19. The author took the recommendations on Q1, Q2, Q3 and Q5–Q10, and answered Q4 with an addition (below).** The original questions and recommendations are kept for the record.
@@ -388,13 +438,15 @@ That lands directly on Q2's recommendation: a room that passes from the doorway 
 - [x] Run against `writing-guide/outline-checklist.md` item by item, with fails stated
 - [x] Craft notes, including what must not appear and where the tension lives
 - [x] Canon gaps flagged rather than invented
-- [ ] **Author decides §6 (especially Q1, Q2, Q3), or redirects the whole thing**
-- [ ] G3: author confirms the outline is ready to draft
-- [ ] Only then: hand to `drafting-author`
+- [x] **Author decides §6 (especially Q1, Q2, Q3), or redirects the whole thing**
+- [x] G3: author confirms the outline is ready to draft
+- [x] Only then: hand to `drafting-author`
 
 ## Work log
+- 2026-12-28 drafting-author: first draft filed at `stories/vector/arc-01/cleanup.md`, 4,753 words. Withheld from the site (`publish: false`) until the author approves it.
+- 2026-12-28 lead-editor: read in full; board of advisors convened.
 - 2026-12-18 development-editor: proposal written. Inputs read: `writing-guide/outline-checklist.md`, `character-journey-worksheet.md`, `style-guide.md`, `story-laws.md`, `stories/CLAUDE.md`, `story-bible/plot-outline/era-1-overview.md` and `arc-01.md`, `characters/eli-reyes.md`, `eli-reyes-journey-worksheet.md`, `emely-reyes.md`, `hector-reyes.md`, `physics-teacher.md`, `eli-character-arc.md`, `moral-framework.md`, `01-world.md`, the whole of `power-system/`, `foreshadowing-map.md`, `plot-twist-inventory.md`, `board/tickets/T-010-decisions.md`, `T-010-proposal.md`, `T-018-decisions.md`, `T-018-spec.md`, `board/audit/readiness-audit.md`, `canon-audit.md`, and `stories/vector/arc-05/the-name-first.md` as a voice reference only.
 - 2026-12-18 development-editor: three findings worth the lead's attention. (1) The slate's clock contradicts `hector-reyes.md`'s 4am alarm — Q1. (2) `writing-guide/CLAUDE.md` states the length target as 1,500–4,000 where `style-guide.md` and `stories/CLAUDE.md` say 3,000–5,000; one of them is wrong. (3) Canon audit G3 ("Eli tells his mother" has no slate slot) sits directly behind this story; this outline deliberately does not close it.
 
 ## Decision log
-- (empty — awaiting author on §6)
+- 2026-12-28 author: PR #8 merged, "let's see that draft." G3 passed. Section 5b overrides the beat sheet; the pillow is feathers, not particle fog.

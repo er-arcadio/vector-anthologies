@@ -19,6 +19,10 @@ tags: [plot, arc-6]
 
 -   Grief: father and son, two men who loved the same woman sitting in the space she left. The father admits he suspected. Not that he knew --- that he wondered and chose not to look too closely. Avoidance dressed as standards.
 
+-   **Idea to include in the draft, not a rule (author, 2027-01-01):** Eli comes home to every light in the apartment on, and his father, who has said "electric bill" his whole life, says nothing. See `../characters/hector-reyes.md`.
+
+-   **Language (settled 2027-01-01):** Eli understands nearly all the Spanish around him in Colombia and can't say what he means in it. See `../characters/eli-reyes.md`.
+
 -   The playing god ceiling fully confronted: could rewrite the accident's effects at a cellular level. Won't. The refusal is active and daily.
 
 -   **Origin investigation:** Butterfly effect chain. Physics teacher's name in the paper trail. Their subsequent conversation. Danny Reeves and bio-control kid. The Group 1 list --- Iris's name, the reporter's name. National reckoning.

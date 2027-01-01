@@ -53,6 +53,7 @@ The author replies `approve`, `approve with changes: ...`, or `reject: ...`. The
 1. **One writer per file.** A specialist writes only the files its ticket names.
 2. **Canon changes are author decisions.** Facts a draft invents are `proposed` until approved.
 3. **The eval is independent.** Never the drafter.
+   - **Questions come before the draft, never with it** (author's rule, 2027-01-01). Before any draft or revision, settle every open choice with the author, including small invented facts: names, habits, catchphrases, backstory. If something new comes up while drafting, stop and ask, or leave it out. A finished draft is handed over as "ready for your review," with no questions attached. Board flags go in the sidecar; any that need his decision are raised before the next round.
 4. **Revision cap**: two draft-critique loops per story, then the lead escalates with a recommendation (revise, rewrite from outline, or shelve).
 5. **WIP limits**: at most 3 tickets `in_progress` and at most 3 in `awaiting_author`, so the author is never flooded. The lead decides what he sees first.
 6. **Everything published is public.** The repo and the reading site are both public, and `build_site.py` publishes every story file regardless of `canon_status` or `eval_status`. Treat "written" as "published" unless the story is deliberately kept out of `stories/`.

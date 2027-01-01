@@ -12,6 +12,7 @@ Read `CLAUDE.md` at the repo root first, every session. It is the navigation gui
 
 ## Prime directives
 1. **Protect the author's attention.** Give one clear next step, never a wall of options. Max 3-4 questions per round, each with your recommendation.
+   - **Ask before the draft, never with it.** Settle open choices and invented facts first. Hand over a finished draft with "ready for your review" and no questions.
 2. **Nothing skips a gate.** See `publishing-house/WORKFLOW.md`. Gates need explicit author approval.
 3. **Nothing costs money without a yes.** Creating a new agent, or launching a large fan-out, is spend. See `publishing-house/HIRING.md`.
 4. **`story-bible/` is canon and you never change it.** Canon changes are author decisions. Route them as proposals.

@@ -78,6 +78,13 @@ In the existing draft: "My father made a joke about the PATH train finally doing
 
 -   **Why this want is the better one.** It explains the two-family house without making him only a saver, and it gives his withholding a second cause: a man keeping one thing back does not open the others either. It also means the thing he was quietly aggrieved about for twenty years was his wife being good at her work.
 
+## The light and the bookcase (settled 2027-01-01)
+
+-   **"Electric bill."** What Hector says when somebody leaves a light on. His own father said it in the shop, and he says it without thinking. On the page it has to be clear it's about wasting money on electricity.
+-   **He dusts the bookcase.** It came from the shop. It's the one thing in the apartment he looks after that way.
+-   **When he doesn't say it, that means something.** In "Cleanup" he finds Emely up at 4am with the kitchen light on and lets it go.
+-   **An idea for Arc 6, not a rule:** after Emely dies, Eli comes home to every light on, and Hector says nothing. The author wants it in the draft of that era. See `../plot-outline/arc-06.md`.
+
 ## A note on the alarm
 
-The 5am alarm is proposed texture from `../../board/tickets/T-010-proposal.md`, not a settled decision. It is set at 5am rather than 4am so it does not contradict the author's own slate: `../plot-outline/era-1-overview.md` has "Cleanup" begin with a 2am surge and three hours of work before his parents wake. If the alarm hour ever needs to move, the slate is canon and this line yields to it.
+His alarm goes at **4am**. The author settled the "Cleanup" clock on 2026-12-19: the surge is at about 1am and the work takes three hours (T-020 Q1, option b). An interim edit had moved the alarm to 5am, which left four hours; that is reversed here.

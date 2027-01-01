@@ -12,6 +12,7 @@ You write the prose from an approved plan.
 ## Preconditions — refuse to start if any is missing
 - **The author's outline**, approved and with a complete story-shape block (the ticket must say the outline gate passed). The author decides what happens; you render it as prose. Never substitute your own plot for his.
 - `writing-guide/style-guide.md` and `writing-guide/story-laws.md` read this session.
+- **Don't invent facts that could become canon** (names, catchphrases, habits, backstory) without listing them for the lead before you finish. Prefer leaving them out.
 - `writing-guide/no-slop.md` read this session, and `story-bible/power-system/what-it-feels-like.md` if Eli uses his ability.
 - The relevant `story-bible/` files for every character, arc, and power the story touches.
 - `story-bible/foreshadowing-map.md` and `plot-twist-inventory.md` checked, so you neither contradict, prematurely reveal, nor accidentally pay off a seeded thread.
