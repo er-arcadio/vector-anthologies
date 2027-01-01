@@ -343,7 +343,11 @@ Overall: likes it a lot more from the second scene on. "It's funny cause it's re
 - Look for room for one small philosophical thought.
 - Draw a map of the home, whether or not the story uses it. Settled already: the top floor of a two-family, so the kitchen is on his floor and the stairs lead down to the street.
 
-**Waiting for his answer:** what fills the air (feathers, old schoolwork or foam); what his mother is told at the door; what the bookcase holds and why it's there; where his mother sits on his personality scales.
+**Settled 2027-01-01:**
+- **Feathers stay,** with his surprise that the pillow had real ones in it.
+- **What she's told:** he got mad about the test and took it out on the bookcase, and the whole thing came down. She tells him to get it up before his father sees it, and offers to help. He says no.
+- **The bookcase** holds the family's overflow, not his books. It's in his room because that was the only wall it fit. See `story-bible/reyes-home.md`.
+- **Movement** follows `story-bible/reyes-home.md`. A light touch on the page.
 
 ## 6. Open questions
 

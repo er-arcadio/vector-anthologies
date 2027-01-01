@@ -20,13 +20,19 @@ The order matters more than the wording. Don't give him a later sensation early.
 
 | When | What he feels | What he makes of it |
 |---|---|---|
-| **Arc 1** | Only during a surge and for a short while after. Blurred, painful, in the wrong place: a soreness that seems to be over by the wall, a thud he feels before he hears it, a hand that feels too big. It fades. He can't use it to find or identify anything. | He thinks he's hurt, sick or tired. He never says "I can feel the bookcase." |
+| **Arc 1** | Only during a surge and for a short while after. Blurred, strange, in the wrong place: a tingling where there isn't any of him, a thud he feels before he hears it, a hand that seems too big. It fades. He can't use it to find or identify anything. | He thinks he's sick, tired or imagining it. He never says "I can feel the bookcase." |
 | **Arc 2** | He can feel what he's holding: its weight, and where it wants to tip. Things very close to him begin to register (proximity sensing, Stage 1). | He starts to trust it. |
 | **Arcs 3-5** | He feels the inside of what he's handling: grain, strain, what it's made of. | He enjoys it, and leans on it. |
 | **Arc 6** | Everything at once, whether he wants it or not (field sensing). | It overwhelms him. Colombia is where he learns to live with it. |
 | **Arc 7 on** | It's quiet unless he listens. | It's just another sense. |
 
 Matches the stages in `arc-by-arc-power-progression.md`. If the two ever disagree, that file wins.
+
+## It doesn't hurt when things break
+
+Settled by the author, 2026-12-31. What he feels from objects is **touch, never pain**. A broken wall is a tingling or just "something weird." If damage hurt him, a falling building would knock him out.
+
+The pain he does feel is the cost to his own body: ears, headache, nausea, the floor tilting (`physical-consequences-and-canon.md`).
 
 ## Writing it
 
