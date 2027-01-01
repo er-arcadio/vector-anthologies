@@ -321,6 +321,30 @@ The foreshadow survives intact and arguably improves, because it is now **pure i
 - **Keep the reader oriented.** Show the room as it is now and, in the retelling, as it was.
 - **Revision done, 2026-12-31.** Second draft written, slop pass and board read complete. Waiting for the author at G4.
 
+## 5d. Author's notes on the second draft, 2026-12-31
+
+Overall: likes it a lot more from the second scene on. "It's funny cause it's real."
+
+**Decided. Apply in the third draft:**
+- Quotation marks around "not perfect" and around "First this happened, then this, then this."
+- Opening needs a clearer "what the fuck is happening," how much he hates not being in control, and the threat of his parents finding this.
+- Cut "Leave them, you'll wake your father. Do it tomorrow." It solves the story in one line, and a few books wouldn't wake him.
+- Other things breaking never hurt him. Replace the sore shoulder with tingling or "something weird." Then correct `story-bible/power-system/what-it-feels-like.md`, which still suggests soreness and pain at a distance.
+- Estimate instead of exact numbers. Exact ones make him seem neurotic and afraid of mistakes.
+- Make it plain what bursts the bag in the second attempt.
+- His father is snoring, not breathing.
+- Cut the bookcase raising hard, especially its last paragraph. Look for other drawn-out parts, and judge them by whether they earn their place, not by word count.
+- "I look at that. I'd been about to drag it back." is unclear.
+- "Every time I shut my eyes the desk goes into the wall" is unclear. Say what's keeping him up: needing to get a grip on what happened and why.
+- In the notebook he takes in, for the first time, that he moved things without touching them. Writing it down gives him some closure.
+- The notebook should tell the reader things the story hasn't, not repeat it.
+- The feathers in the saucer confused him. Make it clear they're the ones from the hall.
+- Keep open how much his mother knows. He likes it as a quiet cliffhanger.
+- Look for room for one small philosophical thought.
+- Draw a map of the home, whether or not the story uses it. Settled already: the top floor of a two-family, so the kitchen is on his floor and the stairs lead down to the street.
+
+**Waiting for his answer:** what fills the air (feathers, old schoolwork or foam); what his mother is told at the door; what the bookcase holds and why it's there; where his mother sits on his personality scales.
+
 ## 6. Open questions
 
 **Resolved 2026-12-19. The author took the recommendations on Q1, Q2, Q3 and Q5–Q10, and answered Q4 with an addition (below).** The original questions and recommendations are kept for the record.
