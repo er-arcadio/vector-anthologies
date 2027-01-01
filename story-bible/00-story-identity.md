@@ -15,6 +15,31 @@ from a boy who hides everything to a man who can control everything is
 the story. The question underneath every arc is the same: what does it
 mean to be powerful and good at the same time?
 
+**What these stories are**
+
+Set by the author, 2026-12-31.
+
+-   **Man vs self.** Whoever we follow, the real fight is with themselves.
+
+-   **No one is the villain of their own story.** Each story belongs to the person we're following and sees the world as they see it. The same event means something different from someone else's side. When we're with Vinny, the reader should be thinking about another person with a life and problems they recognise. Some readers may end up on the "antagonist's" side. That's a success.
+
+-   **The reader builds the big picture.** No single story explains it or says who was right.
+
+-   **It feels real, so people die.** That includes main characters, sometimes without warning. A side character's death may move someone else's story along, but give them something they wanted first, so that a person dies and not a plot device.
+
+**Eli and Vinny: the same boy, twice**
+
+Two boys dealt a bad hand, one thing after another. Neither is good or bad by nature, and the reader should be able to feel for both.
+
+-   **Vinny** turns it into frustration, then resentment, then rage. **Mission:** get the life he deserves, by force. **Needs:** some acceptance, and to be loved by someone.
+-   **Eli** looks for the silver lining, is grateful, and tries to write his own life while accepting what he can't change. **Mission:** do enough good to outweigh the bad he's lived through. **Struggle:** he can't save everyone, and he isn't sure what good means. He's a vigilante. Stopping people means hurting them, and nobody can tell him how much is too much.
+
+Eli grows into that acceptance. At sixteen he doesn't have it: he wants control (`characters/eli-reyes-journey-worksheet.md`).
+
+**The question for the reader:** is it better to fight for what you want, even if people call it chaos, or to accept more of what is? The stories never answer it. They should make the reader look at how they've handled their own life.
+
+Part of the difference is luck. Someone at home asked Eli every morning what he was grateful for. The first person who really noticed Vinny was recruiting him. And it isn't tidy: trying to save everyone is Eli's own refusal to accept things, and in Arc 7 it's Vinny who lets go.
+
 **Core Themes**
 
 -   **Morality as a constant weight:** From the very first use of his power Eli feels the wrongness before the excitement. The question at 16 is should I be doing this at all. The question at 27 is should something like me exist. Same question, incomprehensibly larger stakes.

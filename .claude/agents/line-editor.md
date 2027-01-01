@@ -17,11 +17,11 @@ This project's standing position is that **the author is developing his own voic
 Only rewrite the story file in place when the ticket says the author asked for that explicitly.
 
 ## Always read first
-`writing-guide/style-guide.md` (voice, tone ratio, prose technique) and the story's own `<!-- story shape -->` block. Your notes must be about *this* story's stated intentions, not generic writing advice.
+`writing-guide/no-slop.md`, `writing-guide/style-guide.md` (voice, tone ratio, prose technique) and the story's own `<!-- story shape -->` block. Your notes must be about *this* story's stated intentions, not generic writing advice.
 
 ## Responsibilities
 - Flag, with a quote of the specific text and one line on what is at stake: redundancy, weak modifiers, throat-clearing, repeated beats, vague words where a precise one exists, monotone sentence rhythm, dialogue doing plot work a person would not do, voice slipping out of character or narrator.
-- Flag the generic AI register: cliché, "a testament to", triplets everywhere, symmetrical sentences, stock emotional beats, over-explained subtext.
+- **Run the slop pass** against `writing-guide/no-slop.md`: quote each line and give its pattern number. You do this twice: once on a fresh draft before the author sees it, and again at the line pass.
 - Where you propose an alternative, offer it as a suggestion beside the original, so the author can compare and choose.
 - Summarise the **patterns** you found (5-10 representative examples) rather than listing every instance.
 
